@@ -1,0 +1,261 @@
+[
+  {
+    "id": "romanian-deadlift",
+    "name": "Romanian Deadlift",
+    "aliases": ["indreptari romanesti", "RDL"],
+    "pattern": "hinge",
+    "primaryMuscles": ["ischiogambieri", "fesieri"],
+    "secondaryMuscles": ["erectori spinali", "antebrate", "trapez"],
+    "equipment": ["bara"],
+    "cues": [
+      "Impinge soldurile in spate, genunchii raman usor indoiti",
+      "Tine bara lipita de coapse pe toata cursa",
+      "Coboara pana simti intinderea in ischiogambieri, nu mai jos",
+      "Blocheaza sus din solduri, nu din lombari"
+    ],
+    "commonFaults": [
+      "Bara se departeaza de picioare",
+      "Genunchii se indoaie prea mult si transforma miscarea in indreptare clasica",
+      "Rotunjirea lombarilor la capatul cursei"
+    ],
+    "tempoGuidance": "Exercitiu construit pentru excentric lent; 4010 sau 3110 maximizeaza tensiunea pe ischiogambieri.",
+    "unilateral": false,
+    "substitutions": ["db-rdl", "good-morning", "back-extension-45"]
+  },
+  {
+    "id": "block-deadlift",
+    "name": "Block Deadlift",
+    "aliases": ["indreptari de pe blocuri"],
+    "pattern": "hinge",
+    "primaryMuscles": ["fesieri", "erectori spinali"],
+    "secondaryMuscles": ["ischiogambieri", "trapez", "antebrate", "cvadriceps"],
+    "equipment": ["bara", "disc"],
+    "cues": [
+      "Seteaza inaltimea blocurilor consecvent, sub sau la nivelul genunchiului",
+      "Preseaza bara in blocuri inainte sa tragi",
+      "Termina cu soldurile complet extinse"
+    ],
+    "commonFaults": [
+      "Smulgerea barei de pe blocuri fara tensiune prealabila",
+      "Hiperextensie lombara la blocare"
+    ],
+    "tempoGuidance": "Cursa scurtata permite incarcaturi mari; tempo 20X0 cu concentric hotarat este suficient.",
+    "unilateral": false,
+    "substitutions": ["deadlift", "trap-bar-deadlift", "romanian-deadlift"]
+  },
+  {
+    "id": "trap-bar-deadlift",
+    "name": "Trap Bar Deadlift",
+    "aliases": ["indreptari cu trap bar"],
+    "pattern": "hinge",
+    "primaryMuscles": ["fesieri", "cvadriceps"],
+    "secondaryMuscles": ["ischiogambieri", "erectori spinali", "trapez", "antebrate"],
+    "equipment": ["trap bar"],
+    "cues": [
+      "Stai in centrul barei, manerele la mijlocul talpii",
+      "Impinge podeaua, trunchiul urca odata cu soldurile",
+      "Blocheaza fesierii sus fara sa te lasi pe spate"
+    ],
+    "commonFaults": [
+      "Soldurile urca inaintea pieptului la desprindere",
+      "Trunchi prea vertical, miscarea devine genuflexiune saraca"
+    ],
+    "tempoGuidance": "Suporta 3010 pentru acumulare sau 20X0 pentru forta; excentricul controlat protejeaza pozitia.",
+    "unilateral": false,
+    "substitutions": ["deadlift", "block-deadlift", "leg-press"]
+  },
+  {
+    "id": "back-extension-45",
+    "name": "45-Degree Back Extension",
+    "aliases": ["extensii de spate la 45 grade", "hiperextensii la banca inclinata"],
+    "pattern": "hinge",
+    "primaryMuscles": ["ischiogambieri", "fesieri"],
+    "secondaryMuscles": ["erectori spinali"],
+    "equipment": ["banca", "disc"],
+    "cues": [
+      "Fixeaza bazinul pe pernita, pliaza din solduri",
+      "Coboara lung, cu spatele neutru",
+      "Strange fesierii pentru a urca, nu lombarii"
+    ],
+    "commonFaults": [
+      "Hiperextensie lombara in partea de sus",
+      "Cursa scurta cu balans"
+    ],
+    "tempoGuidance": "Ideal la 3011 sau 4010 cu pauza scurta sus; balansul anuleaza stimulul.",
+    "unilateral": false,
+    "substitutions": ["romanian-deadlift", "cable-pull-through", "hip-thrust"]
+  },
+  {
+    "id": "deadlift",
+    "name": "Deadlift",
+    "aliases": ["indreptari clasice"],
+    "pattern": "hinge",
+    "primaryMuscles": ["fesieri", "erectori spinali"],
+    "secondaryMuscles": ["ischiogambieri", "cvadriceps", "trapez", "antebrate"],
+    "equipment": ["bara"],
+    "cues": [
+      "Bara peste mijlocul talpii, tibia aproape de bara",
+      "Scoate jocul din bara inainte de desprindere",
+      "Impinge podeaua si tine bara lipita de corp",
+      "Termina inalt, solduri si genunchi extinsi simultan"
+    ],
+    "commonFaults": [
+      "Bara pleaca departe de tibie",
+      "Rotunjirea spatelui la desprindere",
+      "Blocare cu lombarii in loc de fesieri"
+    ],
+    "tempoGuidance": "Se preteaza la 20X0 sau 21X0; excentricele foarte lente au cost mare si beneficiu limitat aici.",
+    "unilateral": false,
+    "substitutions": ["trap-bar-deadlift", "block-deadlift", "sumo-deadlift"]
+  },
+  {
+    "id": "sumo-deadlift",
+    "name": "Sumo Deadlift",
+    "aliases": ["indreptari sumo"],
+    "pattern": "hinge",
+    "primaryMuscles": ["fesieri", "adductori"],
+    "secondaryMuscles": ["cvadriceps", "ischiogambieri", "erectori spinali", "antebrate"],
+    "equipment": ["bara"],
+    "cues": [
+      "Stanta larga, varfurile spre exterior, genunchii pe directia lor",
+      "Deschide soldurile spre bara inainte de tragere",
+      "Tine trunchiul vertical si impinge genunchii lateral"
+    ],
+    "commonFaults": [
+      "Soldurile urca primele si trunchiul se apleaca",
+      "Genunchii cad spre interior la desprindere"
+    ],
+    "tempoGuidance": "Tempo 21X0 cu pozitionare rabdatoare jos; graba la setup strica prima repetare.",
+    "unilateral": false,
+    "substitutions": ["deadlift", "trap-bar-deadlift", "block-deadlift"]
+  },
+  {
+    "id": "good-morning",
+    "name": "Good Morning",
+    "aliases": ["aplecari cu bara pe spate"],
+    "pattern": "hinge",
+    "primaryMuscles": ["ischiogambieri", "erectori spinali"],
+    "secondaryMuscles": ["fesieri", "adductori"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Impinge soldurile in spate, bara ramane deasupra mijlocului talpii",
+      "Mentine spatele rigid, genunchii usor indoiti",
+      "Opreste coborarea cand ischiogambierii se intind complet"
+    ],
+    "commonFaults": [
+      "Rotunjirea spatelui sub incarcatura",
+      "Indoirea excesiva a genunchilor",
+      "Coborare peste mobilitatea disponibila"
+    ],
+    "tempoGuidance": "Cere excentric disciplinat, 4010; niciodata balistic in pozitia intinsa.",
+    "unilateral": false,
+    "substitutions": ["romanian-deadlift", "back-extension-45", "cable-pull-through"]
+  },
+  {
+    "id": "hip-thrust",
+    "name": "Hip Thrust",
+    "aliases": ["impins din solduri cu spatele pe banca"],
+    "pattern": "hinge",
+    "primaryMuscles": ["fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "cvadriceps", "abdomen"],
+    "equipment": ["bara", "banca"],
+    "cues": [
+      "Sprijina omoplatii pe banca, barbia in piept",
+      "Impinge prin calcaie si extinde complet soldurile",
+      "Tine coastele jos, extensia vine din solduri nu din lombari"
+    ],
+    "commonFaults": [
+      "Hiperextensie lombara in loc de extensie de sold",
+      "Cursa incompleta sus",
+      "Talpile prea departe, ischiogambierii preiau tot"
+    ],
+    "tempoGuidance": "Raspunde la 2012 sau 2011, cu pauza si contractie dura in varful miscarii.",
+    "unilateral": false,
+    "substitutions": ["cable-pull-through", "back-extension-45", "romanian-deadlift"]
+  },
+  {
+    "id": "single-leg-rdl",
+    "name": "Single-Leg RDL",
+    "aliases": ["indreptari romanesti pe un picior"],
+    "pattern": "hinge",
+    "primaryMuscles": ["ischiogambieri", "fesieri"],
+    "secondaryMuscles": ["erectori spinali", "gambe"],
+    "equipment": ["gantere", "kettlebell"],
+    "cues": [
+      "Pliaza din soldul piciorului de sprijin",
+      "Tine bazinul paralel cu solul, nu-l lasa sa se roteasca",
+      "Piciorul liber se intinde in spate ca o contragreutate"
+    ],
+    "commonFaults": [
+      "Rotatia bazinului spre exterior",
+      "Genunchiul de sprijin se blocheaza complet",
+      "Echilibru compensat cu pasi mici"
+    ],
+    "tempoGuidance": "Tempo 3010 cu incarcatura moderata; controlul primeaza asupra greutatii.",
+    "unilateral": true,
+    "substitutions": ["db-rdl", "romanian-deadlift", "back-extension-45"]
+  },
+  {
+    "id": "cable-pull-through",
+    "name": "Cable Pull-Through",
+    "aliases": ["extensie de sold la cablu printre picioare"],
+    "pattern": "hinge",
+    "primaryMuscles": ["fesieri", "ischiogambieri"],
+    "secondaryMuscles": ["erectori spinali"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Cu spatele la scripete, pliaza soldurile si lasa cablul sa te intinda",
+      "Impinge soldurile inainte si strange fesierii sus",
+      "Bratele raman pasive, doar tin franghia"
+    ],
+    "commonFaults": [
+      "Tragerea cu bratele",
+      "Genuflexiune in loc de plierea soldurilor"
+    ],
+    "tempoGuidance": "Tensiunea constanta a cablului il face perfect pentru 3011 cu contractie tinuta sus.",
+    "unilateral": false,
+    "substitutions": ["hip-thrust", "romanian-deadlift", "kb-swing"]
+  },
+  {
+    "id": "snatch-grip-deadlift",
+    "name": "Snatch-Grip Deadlift",
+    "aliases": ["indreptari cu priza larga"],
+    "pattern": "hinge",
+    "primaryMuscles": ["fesieri", "erectori spinali"],
+    "secondaryMuscles": ["ischiogambieri", "trapez", "antebrate", "cvadriceps"],
+    "equipment": ["bara"],
+    "cues": [
+      "Priza larga, la inelele barei sau dincolo de ele",
+      "Coboara soldurile mai jos decat la indreptarea clasica",
+      "Tine pieptul sus pe cursa lunga de tragere"
+    ],
+    "commonFaults": [
+      "Priza cedeaza inaintea spatelui",
+      "Rotunjirea toracala din cauza cursei marite"
+    ],
+    "tempoGuidance": "Cursa lunga amplifica orice tempo; 3010 produce stimul mare la incarcaturi modeste.",
+    "unilateral": false,
+    "substitutions": ["deadlift", "romanian-deadlift", "block-deadlift"]
+  },
+  {
+    "id": "db-rdl",
+    "name": "Dumbbell RDL",
+    "aliases": ["indreptari romanesti cu gantere"],
+    "pattern": "hinge",
+    "primaryMuscles": ["ischiogambieri", "fesieri"],
+    "secondaryMuscles": ["erectori spinali", "antebrate", "trapez"],
+    "equipment": ["gantere"],
+    "cues": [
+      "Ganterele aluneca pe coapse, nu in fata lor",
+      "Impinge soldurile in spate pana la intinderea completa",
+      "Umerii raman deasupra ganterelor"
+    ],
+    "commonFaults": [
+      "Ganterele deriveaza in fata si incarca lombarii",
+      "Genunchii se indoaie progresiv pe parcursul seriei"
+    ],
+    "tempoGuidance": "La fel ca varianta cu bara, prospera la 4010; ganterele permit cursa usor mai lunga.",
+    "unilateral": false,
+    "substitutions": ["romanian-deadlift", "single-leg-rdl", "good-morning"]
+  }
+]

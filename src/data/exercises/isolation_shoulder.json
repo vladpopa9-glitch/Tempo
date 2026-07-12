@@ -1,0 +1,170 @@
+[
+  {
+    "id": "external-rotation-elbow",
+    "name": "External Rotation",
+    "aliases": ["rotatie externa cu cotul sprijinit"],
+    "pattern": "isolation_shoulder",
+    "primaryMuscles": ["rotatori externi"],
+    "secondaryMuscles": ["deltoid posterior"],
+    "equipment": ["gantere", "cablu", "banca"],
+    "cues": [
+      "Cotul fixat la 90 de grade, sprijinit pe genunchi sau banca",
+      "Roteste antebratul in sus fara sa misti cotul",
+      "Coboara lent pe aceeasi traiectorie"
+    ],
+    "commonFaults": [
+      "Cotul se ridica de pe suport in timpul rotatiei",
+      "Greutate prea mare compensata din incheietura"
+    ],
+    "tempoGuidance": "Rotatorii raspund la lucrul lent si precis: 3010 cu gantere mici, fara exceptii.",
+    "unilateral": true,
+    "substitutions": ["cuban-rotation", "trap-3-raise", "face-pull"]
+  },
+  {
+    "id": "trap-3-raise",
+    "name": "Trap 3 Raise",
+    "aliases": ["ridicare pe directia trapezului inferior"],
+    "pattern": "isolation_shoulder",
+    "primaryMuscles": ["trapez inferior"],
+    "secondaryMuscles": ["deltoid posterior", "romboizi"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Piept sprijinit pe banca inclinata, bratul atarna",
+      "Ridica gantera pe diagonala, in linie cu fibrele trapezului inferior",
+      "Condu miscarea din omoplat, nu din brat"
+    ],
+    "commonFaults": [
+      "Ridicare din deltoid cu omoplatul blocat",
+      "Greutate prea mare care strica traiectoria"
+    ],
+    "tempoGuidance": "Exercitiu de precizie la 3011 cu incarcaturi mici; pauza sus confirma controlul scapular.",
+    "unilateral": true,
+    "substitutions": ["powell-raise", "external-rotation-elbow", "face-pull"]
+  },
+  {
+    "id": "incline-lateral-raise",
+    "name": "Incline Lateral Raise",
+    "aliases": ["fluturari laterale culcat pe o parte"],
+    "pattern": "isolation_shoulder",
+    "primaryMuscles": ["deltoid lateral"],
+    "secondaryMuscles": ["trapez"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Culcat lateral pe banca inclinata, bratul de sus intins pe corp",
+      "Ridica gantera pana la verticala",
+      "Coboara lent fara sa odihnesti bratul pe corp"
+    ],
+    "commonFaults": [
+      "Balans al trunchiului pe banca",
+      "Ridicare peste verticala unde tensiunea dispare"
+    ],
+    "tempoGuidance": "Tensiune din primul grad de miscare: 3010 cu gantere modeste face deltoidul sa urle.",
+    "unilateral": true,
+    "substitutions": ["lateral-raise", "cable-lateral-raise", "powell-raise"]
+  },
+  {
+    "id": "lateral-raise",
+    "name": "Lateral Raise",
+    "aliases": ["fluturari laterale cu gantere"],
+    "pattern": "isolation_shoulder",
+    "primaryMuscles": ["deltoid lateral"],
+    "secondaryMuscles": ["trapez", "deltoid anterior"],
+    "equipment": ["gantere"],
+    "cues": [
+      "Ridica lateral pana la nivelul umerilor",
+      "Coatele usor indoite, conduc miscarea",
+      "Coboara in dublul timpului de urcare"
+    ],
+    "commonFaults": [
+      "Avant din genunchi si trunchi",
+      "Trapezul superior preia si umerii urca spre urechi"
+    ],
+    "tempoGuidance": "Tempo 2020 sau 3010; ganterele mici cu excentric lent bat ganterele mari cu balans.",
+    "unilateral": false,
+    "substitutions": ["cable-lateral-raise", "incline-lateral-raise", "db-shoulder-press"]
+  },
+  {
+    "id": "rear-delt-fly",
+    "name": "Rear Delt Fly",
+    "aliases": ["fluturari inverse pentru deltoidul posterior"],
+    "pattern": "isolation_shoulder",
+    "primaryMuscles": ["deltoid posterior"],
+    "secondaryMuscles": ["romboizi", "trapez"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Trunchi aplecat sau piept sprijinit pe banca",
+      "Deschide bratele lateral cu coatele semi-fixe",
+      "Nu strange omoplatii complet, tine tensiunea pe deltoid"
+    ],
+    "commonFaults": [
+      "Balans al trunchiului la fiecare repetare",
+      "Miscarea devine ramat cu coatele indoite"
+    ],
+    "tempoGuidance": "Muschi mic, cursa scurta: 2011 cu incarcatura mica si repetari controlate.",
+    "unilateral": false,
+    "substitutions": ["powell-raise", "cable-lateral-raise", "face-pull"]
+  },
+  {
+    "id": "cable-lateral-raise",
+    "name": "Cable Lateral Raise",
+    "aliases": ["fluturari laterale la cablu"],
+    "pattern": "isolation_shoulder",
+    "primaryMuscles": ["deltoid lateral"],
+    "secondaryMuscles": ["trapez"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Cablul porneste de jos, prin fata sau prin spatele corpului",
+      "Ridica lateral pana la orizontala umarului",
+      "Rezista activ coborarii"
+    ],
+    "commonFaults": [
+      "Aplecarea trunchiului departe de scripete",
+      "Smulgerea greutatii din start"
+    ],
+    "tempoGuidance": "Tensiunea constanta a cablului valorifica 3010 chiar mai bine decat ganterele.",
+    "unilateral": true,
+    "substitutions": ["lateral-raise", "incline-lateral-raise", "rear-delt-fly"]
+  },
+  {
+    "id": "cuban-rotation",
+    "name": "Cuban Rotation",
+    "aliases": ["rotatie cubaneza"],
+    "pattern": "isolation_shoulder",
+    "primaryMuscles": ["rotatori externi"],
+    "secondaryMuscles": ["deltoid posterior", "trapez"],
+    "equipment": ["bara", "gantere"],
+    "cues": [
+      "Ridica coatele la nivelul umerilor, antebratele atarna",
+      "Roteste antebratele in sus mentinand coatele fixe",
+      "Coboara pe aceeasi traiectorie, fara sa scapi pozitia coatelor"
+    ],
+    "commonFaults": [
+      "Coatele cad in timpul rotatiei",
+      "Greutate de ego care transforma rotatia in smucitura"
+    ],
+    "tempoGuidance": "Bara goala sau gantere mici la 3010; e exercitiu de sanatate a umarului, nu de tonaj.",
+    "unilateral": false,
+    "substitutions": ["external-rotation-elbow", "trap-3-raise", "face-pull"]
+  },
+  {
+    "id": "powell-raise",
+    "name": "Powell Raise",
+    "aliases": ["ridicare laterala culcat pentru deltoidul posterior"],
+    "pattern": "isolation_shoulder",
+    "primaryMuscles": ["deltoid posterior", "trapez inferior"],
+    "secondaryMuscles": ["romboizi"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Culcat lateral, bratul de sus atarna peste corp",
+      "Ridica gantera pe arc pana deasupra umarului",
+      "Blocheaza omoplatul jos in timpul ridicarii"
+    ],
+    "commonFaults": [
+      "Rotatia trunchiului pentru a ajuta ridicarea",
+      "Traiectorie spre fata care muta lucrul pe deltoidul lateral"
+    ],
+    "tempoGuidance": "Incarcatura mica, executie perfecta: 3011 cu pauza scurta in varf.",
+    "unilateral": true,
+    "substitutions": ["rear-delt-fly", "trap-3-raise", "incline-lateral-raise"]
+  }
+]

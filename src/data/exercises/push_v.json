@@ -1,0 +1,171 @@
+[
+  {
+    "id": "military-press",
+    "name": "Military Press",
+    "aliases": ["impins cu bara deasupra capului", "presa militara"],
+    "pattern": "push_v",
+    "primaryMuscles": ["deltoid anterior", "deltoid lateral"],
+    "secondaryMuscles": ["triceps", "trapez", "abdomen"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Strange fesierii si abdomenul inainte de impins",
+      "Impinge bara pe langa fata, apoi adu capul prin fereastra",
+      "Blocheaza bara deasupra crestetului, nu in fata lui"
+    ],
+    "commonFaults": [
+      "Arcuirea lombarilor pentru a compensa umerii",
+      "Bara blocata in fata capului",
+      "Impuls din genunchi la o miscare stricta"
+    ],
+    "tempoGuidance": "Tempo 3010 tine miscarea stricta; excentricul controlat protejeaza lombarii de compensare.",
+    "unilateral": false,
+    "substitutions": ["push-press", "db-shoulder-press", "z-press"]
+  },
+  {
+    "id": "db-shoulder-press",
+    "name": "DB Shoulder Press",
+    "aliases": ["impins cu gantere deasupra capului"],
+    "pattern": "push_v",
+    "primaryMuscles": ["deltoid anterior", "deltoid lateral"],
+    "secondaryMuscles": ["triceps", "trapez"],
+    "equipment": ["gantere"],
+    "cues": [
+      "Porneste cu ganterele la nivelul urechilor",
+      "Impinge usor convergent deasupra capului",
+      "Coboara complet, sub nivelul barbiei"
+    ],
+    "commonFaults": [
+      "Cursa scurtata jos",
+      "Arcuirea spatelui pe masura ce oboseste seria"
+    ],
+    "tempoGuidance": "Raspunde bine la 3010 sau 4010; ganterele permit amplitudine mai mare decat bara.",
+    "unilateral": false,
+    "substitutions": ["seated-db-press", "military-press", "arnold-press"]
+  },
+  {
+    "id": "push-press",
+    "name": "Push Press",
+    "aliases": ["impins cu impuls din picioare"],
+    "pattern": "push_v",
+    "primaryMuscles": ["deltoid anterior", "triceps"],
+    "secondaryMuscles": ["cvadriceps", "fesieri", "trapez", "abdomen"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Dip scurt si vertical din genunchi",
+      "Transfera impulsul in bara si blocheaza rapid deasupra capului",
+      "Trunchiul ramane vertical in timpul dipului"
+    ],
+    "commonFaults": [
+      "Dip prea adanc sau in fata",
+      "Pauza intre dip si impins care pierde impulsul"
+    ],
+    "tempoGuidance": "Concentric exploziv prin definitie: 30X0, cu excentric controlat la revenirea pe umeri.",
+    "unilateral": false,
+    "substitutions": ["military-press", "db-shoulder-press", "hang-power-clean"]
+  },
+  {
+    "id": "seated-db-press",
+    "name": "Seated DB Press",
+    "aliases": ["impins cu gantere din sezut"],
+    "pattern": "push_v",
+    "primaryMuscles": ["deltoid anterior", "deltoid lateral"],
+    "secondaryMuscles": ["triceps", "trapez"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Spatar aproape vertical, lombarii in contact",
+      "Coboara ganterele la nivelul urechilor sau mai jos",
+      "Impinge fara sa impingi capul in fata"
+    ],
+    "commonFaults": [
+      "Alunecarea in jos pe spatar pentru unghi mai comod",
+      "Coatele cad in fata si preia pieptul"
+    ],
+    "tempoGuidance": "Spatarul elimina compensarile, deci suporta 4010 dus aproape de cedare.",
+    "unilateral": false,
+    "substitutions": ["db-shoulder-press", "arnold-press", "machine-chest-press"]
+  },
+  {
+    "id": "arnold-press",
+    "name": "Arnold Press",
+    "aliases": ["impins cu rotatie din sezut"],
+    "pattern": "push_v",
+    "primaryMuscles": ["deltoid anterior", "deltoid lateral"],
+    "secondaryMuscles": ["triceps", "rotatori externi"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Porneste cu palmele spre tine, la nivelul barbiei",
+      "Roteste ganterele in timp ce impingi",
+      "Termina cu palmele in fata deasupra capului"
+    ],
+    "commonFaults": [
+      "Rotatie terminata inainte ca ganterele sa urce",
+      "Cursa scurta jos, fara revenirea palmelor"
+    ],
+    "tempoGuidance": "Rotatia cere cadenta lenta, 3010; viteza strica coordonarea dintre rotatie si impins.",
+    "unilateral": false,
+    "substitutions": ["seated-db-press", "db-shoulder-press", "military-press"]
+  },
+  {
+    "id": "landmine-press",
+    "name": "Landmine Press",
+    "aliases": ["impins la bara ancorata", "impins landmine"],
+    "pattern": "push_v",
+    "primaryMuscles": ["deltoid anterior", "piept"],
+    "secondaryMuscles": ["triceps", "abdomen", "trapez"],
+    "equipment": ["bara"],
+    "cues": [
+      "Tine capatul barei la umar, cotul sub incheietura",
+      "Impinge pe diagonala, sus si inainte",
+      "Blocheaza trunchiul, nu te apleca pe spate"
+    ],
+    "commonFaults": [
+      "Extensie lombara la blocare",
+      "Umarul se ridica spre ureche in timpul impinsului"
+    ],
+    "tempoGuidance": "Unghiul prietenos cu umarul permite 3010 chiar si la cei cu mobilitate limitata deasupra capului.",
+    "unilateral": true,
+    "substitutions": ["db-shoulder-press", "military-press", "push-press"]
+  },
+  {
+    "id": "behind-neck-press",
+    "name": "Behind-the-Neck Press",
+    "aliases": ["impins cu bara dupa ceafa"],
+    "pattern": "push_v",
+    "primaryMuscles": ["deltoid lateral", "deltoid anterior"],
+    "secondaryMuscles": ["triceps", "trapez", "rotatori externi"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Foloseste-l doar cu mobilitate completa a umerilor",
+      "Coboara bara pana la baza cefei, nu mai jos",
+      "Priza mai larga decat la presa din fata"
+    ],
+    "commonFaults": [
+      "Gatul impins in fata pentru a face loc barei",
+      "Coborare fortata sub nivelul confortabil"
+    ],
+    "tempoGuidance": "Cere 3010 strict cu incarcaturi conservatoare; nu e un exercitiu de tonaj.",
+    "unilateral": false,
+    "substitutions": ["military-press", "db-shoulder-press", "seated-db-press"]
+  },
+  {
+    "id": "z-press",
+    "name": "Z Press",
+    "aliases": ["impins din sezut pe podea"],
+    "pattern": "push_v",
+    "primaryMuscles": ["deltoid anterior", "deltoid lateral"],
+    "secondaryMuscles": ["triceps", "abdomen", "erectori spinali"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Sezut pe podea, picioarele intinse in fata",
+      "Trunchi inalt, fara sprijin lombar",
+      "Impinge vertical si blocheaza deasupra crestetului"
+    ],
+    "commonFaults": [
+      "Trunchiul se lasa pe spate la impins",
+      "Rotunjirea spatelui din lipsa mobilitatii soldurilor"
+    ],
+    "tempoGuidance": "Pozitia expune orice compensare; 3010 cu incarcatura modesta e prescriptia corecta.",
+    "unilateral": false,
+    "substitutions": ["military-press", "seated-db-press", "landmine-press"]
+  }
+]

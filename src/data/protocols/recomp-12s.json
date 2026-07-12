@@ -1,0 +1,17 @@
+{
+  "slug": "recomp-12s",
+  "name": "Recomp 12S (GBC + Forta alternate)",
+  "goal": "recomp",
+  "level": "advanced",
+  "daysPerWeek": [3, 4],
+  "phaseWeeks": 12,
+  "methodSummary": "Programul complet de 12 saptamani: alternanta GBC (acumulare) si intensificare de forta, cu giant sets in blocul 3 si wave loading in blocul 4. Alege varianta de 4 zile (4 faze x 3 saptamani) sau 3 zile (3 faze x 4 saptamani).",
+  "parameters": {
+    "repRange": "variabil per faza",
+    "tempoDefault": "4010",
+    "restSeconds": 60,
+    "pairing": "antagonist",
+    "progressionRule": "Progresie dubla + reguli per faza."
+  },
+  "sampleWorkouts": []
+}

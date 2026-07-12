@@ -1,0 +1,27 @@
+{
+  "slug": "one-six-contrast",
+  "name": "1-6 Contrast",
+  "goal": "strength",
+  "level": "advanced",
+  "daysPerWeek": [3, 4],
+  "phaseWeeks": 3,
+  "methodSummary": "Alternare single greu (~95%) cu set de 6 (~80-85%): singla potenteaza neural setul de 6, care devine mai greu decat ar fi posibil izolat. Secventa: 1,6,1,6,1,6.",
+  "parameters": {
+    "repRange": "1/6 alternat",
+    "tempoDefault": "3010",
+    "restSeconds": 180,
+    "pairing": "station",
+    "progressionRule": "Creste greutatea pe setul de 6 cand toate cele 3 seturi de 6 sunt curate; singla urca doar cu tehnica perfecta."
+  },
+  "sampleWorkouts": [
+    {
+      "name": "Bench focus",
+      "type": "contrast",
+      "slots": [
+        { "block": "A", "exercise": "bench-press", "sets": 6, "tempo": "3010", "restSeconds": 180, "waveScheme": [[1, 6], [1, 6], [1, 6]], "intensityNote": "singla ~95% (concentric exploziv), setul de 6 ~80-85%" },
+        { "block": "B1", "exercise": "pendlay-row", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "2011", "restSeconds": 120 },
+        { "block": "B2", "exercise": "db-shoulder-press", "sets": 3, "repRangeMin": 6, "repRangeMax": 8, "tempo": "4010", "restSeconds": 100 }
+      ]
+    }
+  ]
+}

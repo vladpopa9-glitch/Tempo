@@ -1,0 +1,173 @@
+[
+  {
+    "id": "walking-lunge",
+    "name": "Walking Lunge",
+    "aliases": ["fandari in mers"],
+    "pattern": "lunge",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "adductori", "gambe"],
+    "equipment": ["gantere", "greutate corporala"],
+    "cues": [
+      "Pas lung, genunchiul din spate coboara aproape de sol",
+      "Trunchi vertical, privirea inainte",
+      "Impinge prin calcaiul piciorului din fata pentru pasul urmator"
+    ],
+    "commonFaults": [
+      "Pasi scurti care duc genunchiul mult peste varf",
+      "Trunchiul se leagana lateral",
+      "Genunchiul din spate loveste solul"
+    ],
+    "tempoGuidance": "Se prescrie de regula 2010; coborarea controlata conteaza mai mult decat cifra exacta.",
+    "unilateral": true,
+    "substitutions": ["reverse-lunge", "walking-lunge-barbell", "split-squat"]
+  },
+  {
+    "id": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "aliases": ["fandari cu piciorul din spate pe banca"],
+    "pattern": "lunge",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "adductori"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Aseaza siretul piciorului din spate pe banca",
+      "Coboara vertical, greutatea pe piciorul din fata",
+      "Genunchiul din fata pe directia varfului"
+    ],
+    "commonFaults": [
+      "Impingere din piciorul de pe banca",
+      "Trunchiul se apleaca excesiv in fata",
+      "Distanta gresita fata de banca"
+    ],
+    "tempoGuidance": "Raspunde puternic la 3010 sau 4010; excentricul lent stabilizeaza si egalizeaza picioarele.",
+    "unilateral": true,
+    "substitutions": ["split-squat", "front-foot-elevated-split-squat", "step-up"]
+  },
+  {
+    "id": "step-up",
+    "name": "Step-Up",
+    "aliases": ["urcari pe cutie"],
+    "pattern": "lunge",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "gambe"],
+    "equipment": ["gantere", "cutie"],
+    "cues": [
+      "Pune toata talpa pe cutie",
+      "Urca doar din piciorul de pe cutie, celalalt ramane pasiv",
+      "Coboara controlat, nu te lasa sa cazi"
+    ],
+    "commonFaults": [
+      "Impingere din piciorul de jos",
+      "Coborare necontrolata cu aterizare dura",
+      "Cutie prea inalta pentru control"
+    ],
+    "tempoGuidance": "Cheia e excentricul: 3010 obliga piciorul de lucru sa franeze singur coborarea.",
+    "unilateral": true,
+    "substitutions": ["bulgarian-split-squat", "reverse-lunge", "walking-lunge"]
+  },
+  {
+    "id": "reverse-lunge",
+    "name": "Reverse Lunge",
+    "aliases": ["fandari inapoi"],
+    "pattern": "lunge",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "adductori"],
+    "equipment": ["gantere", "greutate corporala"],
+    "cues": [
+      "Paseste in spate si coboara genunchiul spre sol",
+      "Tibia din fata ramane aproape verticala",
+      "Revino impingand prin piciorul din fata"
+    ],
+    "commonFaults": [
+      "Pas prea scurt in spate",
+      "Trunchiul se rasuceste la revenire"
+    ],
+    "tempoGuidance": "Tempo 2010 sau 3010; varianta cea mai usor de controlat pentru excentrice lente dintre fandari.",
+    "unilateral": true,
+    "substitutions": ["walking-lunge", "split-squat", "step-up"]
+  },
+  {
+    "id": "front-foot-elevated-split-squat",
+    "name": "Front-Foot Elevated Split Squat",
+    "aliases": ["fandari statice cu piciorul din fata ridicat"],
+    "pattern": "lunge",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "adductori"],
+    "equipment": ["gantere", "disc"],
+    "cues": [
+      "Ridica talpa din fata pe disc sau treapta joasa",
+      "Coboara pana genunchiul din spate atinge usor solul",
+      "Lasa genunchiul din fata sa avanseze peste varf"
+    ],
+    "commonFaults": [
+      "Cursa incompleta jos",
+      "Greutatea migreaza pe piciorul din spate"
+    ],
+    "tempoGuidance": "Cursa marita cere 3010 cu atingere scurta jos, fara odihna pe genunchi.",
+    "unilateral": true,
+    "substitutions": ["split-squat", "bulgarian-split-squat", "walking-lunge"]
+  },
+  {
+    "id": "lateral-lunge",
+    "name": "Lateral Lunge",
+    "aliases": ["fandari laterale"],
+    "pattern": "lunge",
+    "primaryMuscles": ["adductori", "cvadriceps"],
+    "secondaryMuscles": ["fesieri", "ischiogambieri"],
+    "equipment": ["gantere", "greutate corporala"],
+    "cues": [
+      "Pas lateral amplu, soldul coboara spre calcaiul piciorului de lucru",
+      "Piciorul opus ramane intins, talpa pe sol",
+      "Impinge lateral pentru a reveni in picioare"
+    ],
+    "commonFaults": [
+      "Genunchiul de lucru cade spre interior",
+      "Trunchiul se rotunjeste peste picior"
+    ],
+    "tempoGuidance": "Tempo 3010 cu coborare rabdatoare; adductorii intinsi nu iarta miscarile bruste.",
+    "unilateral": true,
+    "substitutions": ["reverse-lunge", "walking-lunge", "split-squat"]
+  },
+  {
+    "id": "walking-lunge-barbell",
+    "name": "Barbell Walking Lunge",
+    "aliases": ["fandari in mers cu bara"],
+    "pattern": "lunge",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "erectori spinali", "gambe"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Fixeaza bara ca la genuflexiune, trunchi rigid",
+      "Pasi masurati, echilibru inainte de urmatorul pas",
+      "Genunchiul din spate coboara vertical"
+    ],
+    "commonFaults": [
+      "Grabirea pasilor cu pierderea echilibrului",
+      "Trunchiul se inclina in fata sub bara"
+    ],
+    "tempoGuidance": "Se lucreaza la 2010; bara pe spate face excentricele foarte lente greu de justificat.",
+    "unilateral": true,
+    "substitutions": ["walking-lunge", "reverse-lunge", "bulgarian-split-squat"]
+  },
+  {
+    "id": "split-squat",
+    "name": "Split Squat",
+    "aliases": ["fandari statice"],
+    "pattern": "lunge",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "adductori"],
+    "equipment": ["gantere", "bara"],
+    "cues": [
+      "Stanta despartita fixa, coboara vertical intre picioare",
+      "Genunchiul din spate tinteste solul sub sold",
+      "Distributie egala, usor dominanta pe piciorul din fata"
+    ],
+    "commonFaults": [
+      "Impingerea din piciorul din spate",
+      "Baza prea ingusta, echilibru instabil"
+    ],
+    "tempoGuidance": "Punct de plecare ideal pentru tempo unilateral: 3010 cu progresie spre 4010.",
+    "unilateral": true,
+    "substitutions": ["bulgarian-split-squat", "reverse-lunge", "front-foot-elevated-split-squat"]
+  }
+]

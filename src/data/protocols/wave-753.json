@@ -1,0 +1,28 @@
+{
+  "slug": "wave-753",
+  "name": "Wave Loading 7/5/3",
+  "goal": "strength",
+  "level": "advanced",
+  "daysPerWeek": [3, 4],
+  "phaseWeeks": 3,
+  "methodSummary": "Doua valuri de 7/5/3 pe lifturile principale. Fiecare val potenteaza sistemul nervos pentru urmatorul — valul 2 se face mai greu decat valul 1. Doar pentru avansati cu tehnica impecabila.",
+  "parameters": {
+    "repRange": "7/5/3",
+    "tempoDefault": "4010",
+    "restSeconds": 120,
+    "pairing": "antagonist",
+    "progressionRule": "Valul 2: +2-3kg fata de valul 1 pe fiecare treapta. Daca valul 1 nu e curat, valul 2 ramane egal."
+  },
+  "sampleWorkouts": [
+    {
+      "name": "Lower",
+      "type": "wave",
+      "slots": [
+        { "block": "A1", "exercise": "back-squat", "sets": 6, "tempo": "4010", "restSeconds": 120, "waveScheme": [[7, 5, 3], [7, 5, 3]] },
+        { "block": "A2", "exercise": "neutral-grip-chin-up", "sets": 6, "tempo": "3010", "restSeconds": 120, "waveScheme": [[7, 5, 3], [7, 5, 3]], "intensityNote": "lestat" },
+        { "block": "B1", "exercise": "romanian-deadlift", "sets": 4, "repRangeMin": 5, "repRangeMax": 6, "tempo": "4010", "restSeconds": 100 },
+        { "block": "B2", "exercise": "hanging-leg-raise", "sets": 3, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3010", "restSeconds": 75, "intensityNote": "strict" }
+      ]
+    }
+  ]
+}

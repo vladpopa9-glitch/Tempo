@@ -1,0 +1,174 @@
+[
+  {
+    "id": "jump-squat",
+    "name": "Jump Squat",
+    "aliases": ["genuflexiune cu saritura"],
+    "pattern": "explosive",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["gambe", "ischiogambieri"],
+    "equipment": ["greutate corporala", "bara"],
+    "cues": [
+      "Coboara intr-un sfert de genuflexiune si sari maxim",
+      "Aterizeaza moale, pe mijlocul talpii",
+      "Reseteaza pozitia inainte de urmatoarea saritura"
+    ],
+    "commonFaults": [
+      "Aterizari rigide pe calcaie",
+      "Sarituri inlantuite cu amplitudine tot mai mica",
+      "Incarcatura prea mare care ucide viteza"
+    ],
+    "tempoGuidance": "Tempo X: intentie maxima de viteza pe fiecare repetare; opreste setul cand inaltimea scade.",
+    "unilateral": false,
+    "substitutions": ["box-jump", "broad-jump", "kb-swing"]
+  },
+  {
+    "id": "broad-jump",
+    "name": "Broad Jump",
+    "aliases": ["saritura in lungime de pe loc"],
+    "pattern": "explosive",
+    "primaryMuscles": ["fesieri", "cvadriceps"],
+    "secondaryMuscles": ["ischiogambieri", "gambe"],
+    "equipment": ["greutate corporala"],
+    "cues": [
+      "Balanseaza bratele si arunca soldurile inainte",
+      "Extinde complet soldurile in zbor",
+      "Aterizeaza in semigenuflexiune stabila"
+    ],
+    "commonFaults": [
+      "Aterizare cu genunchii cazuti spre interior",
+      "Repetari executate sub oboseala, cu distanta in scadere"
+    ],
+    "tempoGuidance": "Efort maximal pe repetare, pauze complete intre sarituri; niciodata dozat pe tempo lent.",
+    "unilateral": false,
+    "substitutions": ["jump-squat", "box-jump", "med-ball-slam"]
+  },
+  {
+    "id": "kb-swing",
+    "name": "Kettlebell Swing",
+    "aliases": ["balansul cu kettlebell"],
+    "pattern": "explosive",
+    "primaryMuscles": ["fesieri", "ischiogambieri"],
+    "secondaryMuscles": ["erectori spinali", "abdomen", "antebrate"],
+    "equipment": ["kettlebell"],
+    "cues": [
+      "Pliaza din solduri, kettlebell-ul trece sus intre coapse",
+      "Extinde soldurile exploziv, bratele sunt doar franghii",
+      "Blocheaza trunchiul in varf, greutatea la nivelul pieptului"
+    ],
+    "commonFaults": [
+      "Genuflexiune cu ridicare din brate in loc de plierea soldurilor",
+      "Extensie lombara in varful balansului",
+      "Kettlebell coborat prea jos, spre genunchi"
+    ],
+    "tempoGuidance": "Concentric exploziv la fiecare repetare, tempo X; puterea vine din solduri, nu din tonaj.",
+    "unilateral": false,
+    "substitutions": ["kb-snatch", "jump-squat", "cable-pull-through"]
+  },
+  {
+    "id": "box-jump",
+    "name": "Box Jump",
+    "aliases": ["saritura pe cutie"],
+    "pattern": "explosive",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["gambe", "ischiogambieri"],
+    "equipment": ["cutie", "greutate corporala"],
+    "cues": [
+      "Sari si aterizeaza pe cutie in semigenuflexiune",
+      "Extinde complet soldurile pe cutie inainte sa cobori",
+      "Coboara cu pas, nu sari inapoi"
+    ],
+    "commonFaults": [
+      "Cutie prea inalta, aterizare in ghemuit adanc",
+      "Saritul inapoi de pe cutie cu risc pe tendonul ahilean"
+    ],
+    "tempoGuidance": "Fiecare repetare din pozitie resetata, cu intentie maxima; nu e exercitiu de conditie fizica.",
+    "unilateral": false,
+    "substitutions": ["jump-squat", "broad-jump", "step-up"]
+  },
+  {
+    "id": "med-ball-slam",
+    "name": "Med Ball Slam",
+    "aliases": ["trantirea mingii medicinale"],
+    "pattern": "explosive",
+    "primaryMuscles": ["abdomen", "dorsali"],
+    "secondaryMuscles": ["oblici", "triceps", "fesieri"],
+    "equipment": ["minge medicinala"],
+    "cues": [
+      "Ridica mingea deasupra capului cu extensie completa",
+      "Tranteste-o violent folosind tot trunchiul",
+      "Prinde ricoseul si reia fara pauza inutila"
+    ],
+    "commonFaults": [
+      "Aruncare doar din brate, fara flexia trunchiului",
+      "Amplitudine scurta sus, fara extensie completa"
+    ],
+    "tempoGuidance": "Viteza maxima pe fiecare aruncare; cand violenta miscarii scade, setul s-a terminat.",
+    "unilateral": false,
+    "substitutions": ["med-ball-chest-throw", "kb-swing", "cable-woodchop"]
+  },
+  {
+    "id": "med-ball-chest-throw",
+    "name": "Med Ball Chest Throw",
+    "aliases": ["aruncarea mingii medicinale de la piept"],
+    "pattern": "explosive",
+    "primaryMuscles": ["piept", "triceps"],
+    "secondaryMuscles": ["deltoid anterior", "abdomen"],
+    "equipment": ["minge medicinala"],
+    "cues": [
+      "Mingea la piept, coatele sub ea",
+      "Arunca exploziv in perete sau spre partener",
+      "Paseste in aruncare pentru transfer complet"
+    ],
+    "commonFaults": [
+      "Aruncare impinsa lent, fara intentie balistica",
+      "Minge prea grea care transforma aruncarea in impins"
+    ],
+    "tempoGuidance": "Complement balistic al impinsului: intentie maxima, minge usoara, repetari putine si proaspete.",
+    "unilateral": false,
+    "substitutions": ["med-ball-slam", "box-jump", "push-up"]
+  },
+  {
+    "id": "hang-power-clean",
+    "name": "Hang Power Clean",
+    "aliases": ["clean de putere din pozitia atarnat"],
+    "pattern": "explosive",
+    "primaryMuscles": ["fesieri", "trapez"],
+    "secondaryMuscles": ["ischiogambieri", "cvadriceps", "erectori spinali", "antebrate"],
+    "equipment": ["bara"],
+    "cues": [
+      "Porneste cu bara deasupra genunchilor, umerii peste bara",
+      "Extinde exploziv soldurile si ridica din umeri",
+      "Prinde bara pe umeri cu coatele rotite rapid sub ea"
+    ],
+    "commonFaults": [
+      "Tragere timpurie cu bratele",
+      "Prindere cu coatele joase, bara pe incheieturi",
+      "Extensie incompleta a soldurilor"
+    ],
+    "tempoGuidance": "Miscare de putere pura: bara trebuie sa se miste rapid; incarcatura scade daca viteza scade.",
+    "unilateral": false,
+    "substitutions": ["kb-swing", "jump-squat", "push-press"]
+  },
+  {
+    "id": "kb-snatch",
+    "name": "Kettlebell Snatch",
+    "aliases": ["smuls cu kettlebell"],
+    "pattern": "explosive",
+    "primaryMuscles": ["fesieri", "deltoid anterior"],
+    "secondaryMuscles": ["ischiogambieri", "trapez", "antebrate", "abdomen"],
+    "equipment": ["kettlebell"],
+    "cues": [
+      "Balanseaza din solduri si trage kettlebell-ul aproape de corp",
+      "Perforeaza mana in sus cand greutatea trece de cap",
+      "Blocheaza bratul sus cu incheietura neutra"
+    ],
+    "commonFaults": [
+      "Kettlebell-ul loveste antebratul la receptie",
+      "Traiectorie larga departata de corp",
+      "Bratul preia lucrul soldurilor"
+    ],
+    "tempoGuidance": "Balistic prin definitie: fiecare repetare cu intentie de viteza maxima, tehnica inaintea tonajului.",
+    "unilateral": true,
+    "substitutions": ["kb-swing", "hang-power-clean", "jump-squat"]
+  }
+]

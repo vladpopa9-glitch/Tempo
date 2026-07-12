@@ -1,0 +1,171 @@
+[
+  {
+    "id": "incline-db-curl",
+    "name": "Incline DB Curl",
+    "aliases": ["flexii cu gantere la banca inclinata"],
+    "pattern": "isolation_arm",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["antebrate", "deltoid anterior"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Spatar la 45-60 de grade, bratele atarna in spatele trunchiului",
+      "Flecteaza fara sa misti coatele in fata",
+      "Coboara pana la extensia completa a bratelor"
+    ],
+    "commonFaults": [
+      "Coatele migreaza in fata si scurteaza cursa",
+      "Balans al umerilor pentru a porni repetarea"
+    ],
+    "tempoGuidance": "Pozitia intinsa a bicepsului rasplateste 4010; excentricul lent aici e regele.",
+    "unilateral": false,
+    "substitutions": ["barbell-curl", "spider-curl", "hammer-curl"]
+  },
+  {
+    "id": "barbell-curl",
+    "name": "Barbell Curl",
+    "aliases": ["flexii cu bara"],
+    "pattern": "isolation_arm",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["antebrate"],
+    "equipment": ["bara"],
+    "cues": [
+      "Coatele fixate langa trunchi",
+      "Flecteaza pana la contractia completa fara a ridica umerii",
+      "Coboara controlat pana bratele sunt drepte"
+    ],
+    "commonFaults": [
+      "Balans din trunchi la repetarile grele",
+      "Coborare in cadere libera",
+      "Cursa scurtata jos"
+    ],
+    "tempoGuidance": "Standard 3010; pentru intensitate, 5010 la incarcaturi moderate umileste orice ego.",
+    "unilateral": false,
+    "substitutions": ["preacher-curl", "incline-db-curl", "hammer-curl"]
+  },
+  {
+    "id": "hammer-curl",
+    "name": "Hammer Curl",
+    "aliases": ["flexii ciocan"],
+    "pattern": "isolation_arm",
+    "primaryMuscles": ["biceps", "antebrate"],
+    "secondaryMuscles": [],
+    "equipment": ["gantere"],
+    "cues": [
+      "Priza neutra pe toata durata miscarii",
+      "Flecteaza fara rotatia incheieturii",
+      "Coatele raman lipite de trunchi"
+    ],
+    "commonFaults": [
+      "Leganarea ganterelor cu avant",
+      "Coatele fug in fata la contractie"
+    ],
+    "tempoGuidance": "Raspunde la 3010; brahialul creste din excentrice lente mai mult decat din tonaj.",
+    "unilateral": false,
+    "substitutions": ["incline-db-curl", "barbell-curl", "preacher-curl"]
+  },
+  {
+    "id": "rope-pushdown",
+    "name": "Rope Pushdown",
+    "aliases": ["extensii la cablu cu franghie"],
+    "pattern": "isolation_arm",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": ["antebrate"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Coatele fixe langa trunchi",
+      "Extinde si desparte capetele franghiei jos",
+      "Controleaza revenirea fara sa ridici umerii"
+    ],
+    "commonFaults": [
+      "Coatele se departeaza de corp si intra pieptul in lucru",
+      "Aplecarea trunchiului peste greutate"
+    ],
+    "tempoGuidance": "Tempo 2011 cu blocare tinuta jos; tensiunea cablului face pauza concentrica valoroasa.",
+    "unilateral": false,
+    "substitutions": ["overhead-triceps-extension", "skull-crusher", "close-grip-bench-press"]
+  },
+  {
+    "id": "preacher-curl",
+    "name": "Preacher Curl",
+    "aliases": ["flexii la banca Scott"],
+    "pattern": "isolation_arm",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["antebrate"],
+    "equipment": ["bara EZ", "banca"],
+    "cues": [
+      "Bratele complet sprijinite pe pernita",
+      "Coboara pana aproape de extensia totala",
+      "Flecteaza fara sa ridici coatele de pe suport"
+    ],
+    "commonFaults": [
+      "Extensie incompleta jos de frica pozitiei intinse",
+      "Ridicarea trunchiului pentru a ajuta repetarea"
+    ],
+    "tempoGuidance": "Pernita elimina triseul: 4010 cu atentie maxima in ultimul sfert al coborarii.",
+    "unilateral": false,
+    "substitutions": ["barbell-curl", "spider-curl", "incline-db-curl"]
+  },
+  {
+    "id": "spider-curl",
+    "name": "Spider Curl",
+    "aliases": ["flexii cu pieptul pe banca inclinata"],
+    "pattern": "isolation_arm",
+    "primaryMuscles": ["biceps"],
+    "secondaryMuscles": ["antebrate"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Pieptul pe spatar, bratele atarna vertical",
+      "Flecteaza strict, doar antebratul se misca",
+      "Strange varful contractiei o clipa"
+    ],
+    "commonFaults": [
+      "Balansarea bratelor inainte si inapoi",
+      "Amplitudine scurtata la oboseala"
+    ],
+    "tempoGuidance": "Pozitia scurta a bicepsului cere 2012, cu pauza in contractie maxima.",
+    "unilateral": false,
+    "substitutions": ["preacher-curl", "incline-db-curl", "barbell-curl"]
+  },
+  {
+    "id": "overhead-triceps-extension",
+    "name": "Overhead Triceps Extension",
+    "aliases": ["extensii pentru triceps deasupra capului"],
+    "pattern": "isolation_arm",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": ["antebrate"],
+    "equipment": ["cablu", "gantere"],
+    "cues": [
+      "Coatele sus si stranse langa cap",
+      "Coboara greutatea in spatele capului pana la intinderea completa",
+      "Extinde fara sa misti bratul din umar"
+    ],
+    "commonFaults": [
+      "Coatele se evazeaza lateral",
+      "Arcuirea lombarilor cand greutatea creste"
+    ],
+    "tempoGuidance": "Capul lung al tricepsului sub intindere: 3010 cu cursa completa bate greutatile mari.",
+    "unilateral": false,
+    "substitutions": ["rope-pushdown", "skull-crusher", "close-grip-bench-press"]
+  },
+  {
+    "id": "skull-crusher",
+    "name": "Skull Crusher",
+    "aliases": ["extensii cu bara EZ la frunte"],
+    "pattern": "isolation_arm",
+    "primaryMuscles": ["triceps"],
+    "secondaryMuscles": ["antebrate"],
+    "equipment": ["bara EZ", "banca"],
+    "cues": [
+      "Coboara bara spre frunte sau in spatele capului",
+      "Coatele fixe, indreptate spre tavan",
+      "Extinde complet fara sa transformi miscarea in impins"
+    ],
+    "commonFaults": [
+      "Coatele se departeaza si preia pieptul",
+      "Coborare rapida periculoasa pentru coate"
+    ],
+    "tempoGuidance": "Tempo 3010 obligatoriu; coatele iarta excentricul lent si pedepsesc ricoseul.",
+    "unilateral": false,
+    "substitutions": ["overhead-triceps-extension", "rope-pushdown", "close-grip-bench-press"]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "slug": "strength-speed-contrast",
+  "name": "Contrast Forta-Viteza",
+  "goal": "athleticism",
+  "level": "advanced",
+  "daysPerWeek": [2, 3],
+  "phaseWeeks": 3,
+  "methodSummary": "Pereche: lift greu (3-5 rep) urmat de miscare exploziva pe acelasi pattern (potentare post-activare). Pentru atleti: transfera forta in putere. Explozivul se opreste cand viteza scade vizibil.",
+  "parameters": {
+    "repRange": "3-5 greu / 5-8 exploziv",
+    "tempoDefault": "3010",
+    "restSeconds": 180,
+    "pairing": "contrast",
+    "progressionRule": "Progresie pe liftul greu; explozivul ramane la greutate corporala sau incarcare mica (10-20%)."
+  },
+  "sampleWorkouts": [
+    {
+      "name": "Lower Power",
+      "type": "contrast",
+      "slots": [
+        { "block": "A1", "exercise": "back-squat", "sets": 4, "repRangeMin": 3, "repRangeMax": 5, "tempo": "3010", "restSeconds": 20, "intensityNote": "85%+, apoi direct la A2" },
+        { "block": "A2", "exercise": "jump-squat", "sets": 4, "repRangeMin": 5, "repRangeMax": 8, "tempo": "X", "restSeconds": 180, "intensityNote": "greutate corporala" },
+        { "block": "B1", "exercise": "trap-bar-deadlift", "sets": 3, "repRangeMin": 3, "repRangeMax": 5, "tempo": "2010", "restSeconds": 20 },
+        { "block": "B2", "exercise": "broad-jump", "sets": 3, "repRangeMin": 5, "repRangeMax": 5, "tempo": "X", "restSeconds": 180 }
+      ]
+    }
+  ]
+}

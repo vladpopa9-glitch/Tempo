@@ -1,0 +1,171 @@
+[
+  {
+    "id": "lying-leg-curl",
+    "name": "Lying Leg Curl",
+    "aliases": ["flexii pentru ischiogambieri culcat la aparat"],
+    "pattern": "isolation_leg",
+    "primaryMuscles": ["ischiogambieri"],
+    "secondaryMuscles": ["gambe", "fesieri"],
+    "equipment": ["aparat"],
+    "cues": [
+      "Bazinul lipit de pernita pe toata cursa",
+      "Trage calcaiele spre fese pana la contractia completa",
+      "Coboara lent pana la extensia totala a genunchilor"
+    ],
+    "commonFaults": [
+      "Bazinul se ridica pentru a scurta miscarea",
+      "Coborare in cadere libera",
+      "Cursa scurtata sus"
+    ],
+    "tempoGuidance": "Ischiogambierii raspund excelent la excentrice lungi: 4010 sau 5010 e prescriptia standard.",
+    "unilateral": false,
+    "substitutions": ["seated-leg-curl", "kneeling-leg-curl", "romanian-deadlift"]
+  },
+  {
+    "id": "seated-leg-curl",
+    "name": "Seated Leg Curl",
+    "aliases": ["flexii pentru ischiogambieri din sezut la aparat"],
+    "pattern": "isolation_leg",
+    "primaryMuscles": ["ischiogambieri"],
+    "secondaryMuscles": ["gambe"],
+    "equipment": ["aparat"],
+    "cues": [
+      "Fixeaza coapsele ferm sub pernita superioara",
+      "Trage calcaiele sub scaun cat mai adanc",
+      "Rezista revenirii pana la extensia completa"
+    ],
+    "commonFaults": [
+      "Bazinul aluneca in fata pe scaun",
+      "Amplitudine scurtata la ambele capete"
+    ],
+    "tempoGuidance": "Soldul flectat lungeste ischiogambierii; tempo 4010 aici produce stimul superior variantei culcat.",
+    "unilateral": false,
+    "substitutions": ["lying-leg-curl", "kneeling-leg-curl", "nordic-leg-curl"]
+  },
+  {
+    "id": "kneeling-leg-curl",
+    "name": "Kneeling Leg Curl",
+    "aliases": ["flexii pentru ischiogambieri unilateral la aparat"],
+    "pattern": "isolation_leg",
+    "primaryMuscles": ["ischiogambieri"],
+    "secondaryMuscles": ["gambe"],
+    "equipment": ["aparat"],
+    "cues": [
+      "Sold fixat pe suport, coapsa nemiscata",
+      "Flecteaza un picior pana la contractie completa",
+      "Egaleaza repetarile si tempo-ul intre picioare"
+    ],
+    "commonFaults": [
+      "Rotatia bazinului la repetarile grele",
+      "Piciorul dominant lucreaza mai repede"
+    ],
+    "tempoGuidance": "Varianta unilaterala expune diferentele stanga-dreapta; 3010 identic pe ambele picioare.",
+    "unilateral": true,
+    "substitutions": ["lying-leg-curl", "seated-leg-curl", "single-leg-rdl"]
+  },
+  {
+    "id": "nordic-leg-curl",
+    "name": "Nordic Leg Curl",
+    "aliases": ["flexii nordice pentru ischiogambieri"],
+    "pattern": "isolation_leg",
+    "primaryMuscles": ["ischiogambieri"],
+    "secondaryMuscles": ["fesieri", "gambe", "erectori spinali"],
+    "equipment": ["greutate corporala", "aparat"],
+    "cues": [
+      "Gleznele ancorate ferm, corpul rigid din genunchi in sus",
+      "Coboara cat mai lent cu soldurile extinse",
+      "Amortizeaza cu mainile si impinge usor pentru revenire"
+    ],
+    "commonFaults": [
+      "Frangerea din solduri in timpul coborarii",
+      "Cadere brusca dupa primele grade de miscare"
+    ],
+    "tempoGuidance": "Exercitiu excentric prin definitie: coboara in 4-6 secunde, revenirea poate fi asistata.",
+    "unilateral": false,
+    "substitutions": ["lying-leg-curl", "seated-leg-curl", "back-extension-45"]
+  },
+  {
+    "id": "leg-extension",
+    "name": "Leg Extension",
+    "aliases": ["extensii pentru cvadriceps la aparat"],
+    "pattern": "isolation_leg",
+    "primaryMuscles": ["cvadriceps"],
+    "secondaryMuscles": [],
+    "equipment": ["aparat"],
+    "cues": [
+      "Spatele lipit de spatar, genunchii aliniati cu axul aparatului",
+      "Extinde complet si strange cvadricepsul sus",
+      "Coboara lent fara sa lasi placa sa se aseze"
+    ],
+    "commonFaults": [
+      "Bazinul se ridica de pe scaun la extensie",
+      "Extensie incompleta cu greutate mare"
+    ],
+    "tempoGuidance": "Tempo 3011 cu pauza in extensie completa; singura izolare pura de cvadriceps, foloseste-o lent.",
+    "unilateral": false,
+    "substitutions": ["cyclist-squat", "hack-squat"]
+  },
+  {
+    "id": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "aliases": ["ridicari pe varfuri din picioare"],
+    "pattern": "isolation_leg",
+    "primaryMuscles": ["gambe"],
+    "secondaryMuscles": [],
+    "equipment": ["aparat", "gantere"],
+    "cues": [
+      "Genunchii intinsi, urca maxim pe varfuri",
+      "Pauza sus in contractie completa",
+      "Coboara pana calcaiele trec sub nivelul treptei"
+    ],
+    "commonFaults": [
+      "Ricoseu din tendonul ahilean jos",
+      "Cursa scurta si repetari grabite"
+    ],
+    "tempoGuidance": "Gambele traiesc din pauze: 2211 cu oprire jos in intindere si sus in contractie.",
+    "unilateral": false,
+    "substitutions": ["seated-calf-raise", "calf-press-leg-press"]
+  },
+  {
+    "id": "seated-calf-raise",
+    "name": "Seated Calf Raise",
+    "aliases": ["ridicari pe varfuri din sezut"],
+    "pattern": "isolation_leg",
+    "primaryMuscles": ["gambe"],
+    "secondaryMuscles": [],
+    "equipment": ["aparat"],
+    "cues": [
+      "Genunchii la 90 de grade sub pernita",
+      "Urca pe varfuri pana la contractia maxima",
+      "Intindere completa jos la fiecare repetare"
+    ],
+    "commonFaults": [
+      "Balans al greutatii cu repetari pe jumatate",
+      "Lipsa pauzei in pozitia intinsa"
+    ],
+    "tempoGuidance": "Solearul cere timp sub tensiune: 2210 cu serii mai lungi decat la varianta din picioare.",
+    "unilateral": false,
+    "substitutions": ["standing-calf-raise", "calf-press-leg-press"]
+  },
+  {
+    "id": "calf-press-leg-press",
+    "name": "Calf Press",
+    "aliases": ["impins pe varfuri la presa de picioare"],
+    "pattern": "isolation_leg",
+    "primaryMuscles": ["gambe"],
+    "secondaryMuscles": [],
+    "equipment": ["aparat"],
+    "cues": [
+      "Talpile pe marginea de jos a platformei",
+      "Impinge din varfuri cu genunchii aproape intinsi",
+      "Lasa platforma sa intinda gambele complet la revenire"
+    ],
+    "commonFaults": [
+      "Indoirea genunchilor care transforma miscarea in presa partiala",
+      "Amplitudine minima cu toata stiva"
+    ],
+    "tempoGuidance": "Stabilitatea presei permite 3110 strict, cu pauza in intindere; ricoseul e risipa curata.",
+    "unilateral": false,
+    "substitutions": ["standing-calf-raise", "seated-calf-raise"]
+  }
+]

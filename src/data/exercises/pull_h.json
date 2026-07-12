@@ -1,0 +1,256 @@
+[
+  {
+    "id": "seated-cable-row",
+    "name": "Seated Cable Row",
+    "aliases": ["ramat la cablu din sezut"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["biceps", "trapez", "deltoid posterior", "erectori spinali"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Trunchi vertical, piept sus",
+      "Trage manerul spre abdomen conducand cu coatele",
+      "Lasa omoplatii sa alunece in fata la revenire"
+    ],
+    "commonFaults": [
+      "Balans al trunchiului pentru avant",
+      "Umerii se rostogolesc in fata la intindere",
+      "Tragere cu bicepsul, coatele raman late"
+    ],
+    "tempoGuidance": "Cablu cu tensiune constanta: 3011 sau 2012, cu pauza in contractie completa.",
+    "unilateral": false,
+    "substitutions": ["cable-row-rope", "seated-row-wide", "chest-supported-row"]
+  },
+  {
+    "id": "one-arm-db-row",
+    "name": "One-Arm DB Row",
+    "aliases": ["ramat cu gantera cu sprijin pe banca"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali"],
+    "secondaryMuscles": ["romboizi", "biceps", "trapez", "deltoid posterior"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Sprijin ferm cu mana si genunchiul pe banca",
+      "Trage gantera spre sold, nu spre umar",
+      "Lasa bratul sa se intinda complet jos"
+    ],
+    "commonFaults": [
+      "Rotatia trunchiului pentru a ridica greutatea",
+      "Cursa scurta cu gantera prea grea",
+      "Umarul urca spre ureche la tragere"
+    ],
+    "tempoGuidance": "Tempo 3011 cu pauza scurta sus tine miscarea curata cand greutatile cresc.",
+    "unilateral": true,
+    "substitutions": ["db-row-incline", "meadows-row", "seated-cable-row"]
+  },
+  {
+    "id": "pendlay-row",
+    "name": "Pendlay Row",
+    "aliases": ["ramat cu bara de pe podea"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["trapez", "biceps", "erectori spinali"],
+    "equipment": ["bara"],
+    "cues": [
+      "Trunchi paralel cu solul, bara pe podea intre repetari",
+      "Trage exploziv spre baza sternului",
+      "Coboara controlat si reseteaza fiecare repetare"
+    ],
+    "commonFaults": [
+      "Ridicarea trunchiului in timpul tragerii",
+      "Repetari inlantuite fara resetare pe podea"
+    ],
+    "tempoGuidance": "Concentric agresiv de pe podea: 21X0, cu excentric suficient de lung ca bara sa nu cada.",
+    "unilateral": false,
+    "substitutions": ["barbell-row", "t-bar-row", "chest-supported-row"]
+  },
+  {
+    "id": "seated-row-wide",
+    "name": "Wide-Grip Seated Row",
+    "aliases": ["ramat la cablu cu priza larga"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["romboizi", "trapez", "deltoid posterior"],
+    "secondaryMuscles": ["dorsali", "biceps"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Priza larga pe bara lunga, coatele sus si late",
+      "Trage spre baza pieptului",
+      "Strange omoplatii la fiecare repetare"
+    ],
+    "commonFaults": [
+      "Coatele cad si miscarea devine ramat ingust",
+      "Trunchiul se lasa pe spate"
+    ],
+    "tempoGuidance": "Prescrie 2012; pauza dubla in retractie invata omoplatii sa lucreze.",
+    "unilateral": false,
+    "substitutions": ["seated-cable-row", "face-pull", "chest-supported-row"]
+  },
+  {
+    "id": "face-pull",
+    "name": "Face Pull",
+    "aliases": ["tras la cablu spre fata"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["deltoid posterior", "rotatori externi"],
+    "secondaryMuscles": ["trapez inferior", "romboizi"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Scripete la nivelul fetei, franghie in ambele maini",
+      "Trage spre nas despartind capetele franghiei",
+      "Termina cu pumnii langa urechi si coatele sus"
+    ],
+    "commonFaults": [
+      "Tragere spre piept in loc de fata",
+      "Greutate prea mare compensata din trunchi"
+    ],
+    "tempoGuidance": "Exercitiu de calitate, nu de tonaj: 2012 cu pauza tinuta in pozitia finala.",
+    "unilateral": false,
+    "substitutions": ["seated-row-wide", "cable-row-rope", "rear-delt-fly"]
+  },
+  {
+    "id": "barbell-row",
+    "name": "Barbell Row",
+    "aliases": ["ramat cu bara"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["trapez", "biceps", "erectori spinali", "ischiogambieri"],
+    "equipment": ["bara"],
+    "cues": [
+      "Trunchi inclinat la 45 de grade sau mai jos, fixat",
+      "Trage bara spre abdomenul inferior",
+      "Coatele merg pe langa corp, nu lateral"
+    ],
+    "commonFaults": [
+      "Trunchiul urca cu fiecare repetare grea",
+      "Bara trasa cu balans din lombari"
+    ],
+    "tempoGuidance": "Tempo 2010 sau 3010; unghiul trunchiului trebuie sa supravietuiasca intregii serii.",
+    "unilateral": false,
+    "substitutions": ["pendlay-row", "t-bar-row", "seated-cable-row"]
+  },
+  {
+    "id": "chest-supported-row",
+    "name": "Chest-Supported Row",
+    "aliases": ["ramat cu pieptul sprijinit"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["trapez", "biceps", "deltoid posterior"],
+    "equipment": ["aparat", "banca"],
+    "cues": [
+      "Pieptul lipit de spatar pe toata seria",
+      "Trage coatele in spate si strange omoplatii",
+      "Intinde complet bratele jos fara sa lasi umerii sa cada"
+    ],
+    "commonFaults": [
+      "Pieptul se dezlipeste de spatar la repetarile grele",
+      "Cursa scurtata sus"
+    ],
+    "tempoGuidance": "Sprijinul elimina triseul, deci suporta 3011 sau 4010 duse aproape de cedare.",
+    "unilateral": false,
+    "substitutions": ["db-row-incline", "t-bar-row", "seated-cable-row"]
+  },
+  {
+    "id": "t-bar-row",
+    "name": "T-Bar Row",
+    "aliases": ["ramat la bara T"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["trapez", "biceps", "erectori spinali"],
+    "equipment": ["bara", "aparat"],
+    "cues": [
+      "Calare peste bara, trunchi fixat aproape de paralel",
+      "Trage manerul spre piept cu coatele stranse",
+      "Controleaza coborarea pana la extensie completa"
+    ],
+    "commonFaults": [
+      "Trunchiul se ridica pentru a scurta cursa",
+      "Discuri late care blocheaza contractia completa"
+    ],
+    "tempoGuidance": "Tempo 2011 tine incarcatura onesta; pauza scurta in contractie face diferenta.",
+    "unilateral": false,
+    "substitutions": ["barbell-row", "pendlay-row", "chest-supported-row"]
+  },
+  {
+    "id": "cable-row-rope",
+    "name": "Rope Cable Row",
+    "aliases": ["ramat la cablu cu franghie"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["biceps", "deltoid posterior", "trapez"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Trage franghia spre abdomen si desparte capetele la final",
+      "Coatele raman aproape de corp",
+      "Rezista intinderii la revenire"
+    ],
+    "commonFaults": [
+      "Capetele franghiei raman lipite, cursa se scurteaza",
+      "Balans din trunchi"
+    ],
+    "tempoGuidance": "Franghia permite contractie mai lunga: 3012 valorifica finalul de cursa.",
+    "unilateral": false,
+    "substitutions": ["seated-cable-row", "face-pull", "seated-row-wide"]
+  },
+  {
+    "id": "inverted-row",
+    "name": "Inverted Row",
+    "aliases": ["ramat inversat la bara"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["biceps", "trapez", "abdomen"],
+    "equipment": ["greutate corporala", "bara", "rack"],
+    "cues": [
+      "Corp rigid ca la flotare, cu fata in sus",
+      "Trage pieptul la bara",
+      "Coboara controlat fara sa lasi soldurile sa cada"
+    ],
+    "commonFaults": [
+      "Soldurile se frang la mijlocul seriei",
+      "Cursa incompleta, pieptul nu ajunge la bara"
+    ],
+    "tempoGuidance": "Ajusteaza dificultatea din unghi si prescrie 3011; excentricul lent e stimulul principal.",
+    "unilateral": false,
+    "substitutions": ["seated-cable-row", "chest-supported-row", "pull-up-pronated"]
+  },
+  {
+    "id": "meadows-row",
+    "name": "Meadows Row",
+    "aliases": ["ramat unilateral la bara ancorata"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali"],
+    "secondaryMuscles": ["romboizi", "trapez", "biceps", "antebrate"],
+    "equipment": ["bara"],
+    "cues": [
+      "Priza pronata pe capatul gros al barei",
+      "Pozitie decalata, trage cotul sus si in spate",
+      "Lasa greutatea sa intinda dorsalul jos"
+    ],
+    "commonFaults": [
+      "Rotatia trunchiului la tragere",
+      "Priza cedeaza inaintea spatelui"
+    ],
+    "tempoGuidance": "Tempo 2011 cu accent pe intinderea de jos; priza groasa limiteaza excentricele lungi.",
+    "unilateral": true,
+    "substitutions": ["one-arm-db-row", "t-bar-row", "db-row-incline"]
+  },
+  {
+    "id": "db-row-incline",
+    "name": "Incline DB Row",
+    "aliases": ["ramat cu gantere pe banca inclinata"],
+    "pattern": "pull_h",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["trapez", "deltoid posterior", "biceps"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Piept pe spatarul inclinat, brate atarnand",
+      "Trage ganterele spre solduri",
+      "Strange omoplatii fara sa ridici pieptul"
+    ],
+    "commonFaults": [
+      "Impingerea cu picioarele pentru avant",
+      "Amplitudine scurtata la oboseala"
+    ],
+    "tempoGuidance": "Banca elimina compensarile: 3011 sau 4010, ideale pentru acumulare curata.",
+    "unilateral": false,
+    "substitutions": ["chest-supported-row", "one-arm-db-row", "seated-cable-row"]
+  }
+]

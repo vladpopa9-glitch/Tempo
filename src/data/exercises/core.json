@@ -1,0 +1,256 @@
+[
+  {
+    "id": "ab-wheel",
+    "name": "Ab Wheel Rollout",
+    "aliases": ["rulare cu roata abdominala"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen"],
+    "secondaryMuscles": ["oblici", "dorsali", "flexori sold"],
+    "equipment": ["roata abdominala"],
+    "cues": [
+      "Porneste din genunchi cu bazinul basculat posterior",
+      "Ruleaza inainte doar cat poti tine lombarii neutri",
+      "Revino tragand cu abdomenul, nu cu soldurile"
+    ],
+    "commonFaults": [
+      "Lombarii cad in extensie la capatul rularii",
+      "Soldurile se frang si preiau miscarea",
+      "Amplitudine peste nivelul de control"
+    ],
+    "tempoGuidance": "Excentricul e exercitiul: ruleaza in 3-4 secunde si revino in 2, fara graba.",
+    "unilateral": false,
+    "substitutions": ["plank", "dragon-flag", "cable-crunch"]
+  },
+  {
+    "id": "hanging-leg-raise",
+    "name": "Hanging Leg Raise",
+    "aliases": ["ridicari de picioare din atarnat"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen", "flexori sold"],
+    "secondaryMuscles": ["oblici", "antebrate"],
+    "equipment": ["bara de tractiuni"],
+    "cues": [
+      "Atarna fara balans, umerii activi",
+      "Ruleaza bazinul spre piept, nu doar picioarele",
+      "Coboara lent pana la verticala completa"
+    ],
+    "commonFaults": [
+      "Balans compensator din umeri",
+      "Ridicare doar din flexorii soldului, fara rularea bazinului"
+    ],
+    "tempoGuidance": "Excentric de 3 secunde minim; balansul apare exact cand tempo-ul dispare.",
+    "unilateral": false,
+    "substitutions": ["garhammer-raise", "l-sit", "cable-crunch"]
+  },
+  {
+    "id": "cable-woodchop",
+    "name": "Cable Woodchop",
+    "aliases": ["taietura de lemne la cablu", "rotatii la cablu"],
+    "pattern": "core",
+    "primaryMuscles": ["oblici"],
+    "secondaryMuscles": ["abdomen", "fesieri"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Roteste din trunchi si solduri, bratele raman intinse",
+      "Pivoteaza pe piciorul dinspre scripete",
+      "Controleaza revenirea pe aceeasi traiectorie"
+    ],
+    "commonFaults": [
+      "Tragere cu bratele in loc de rotatia trunchiului",
+      "Lombarii se rotesc in loc de solduri si torace"
+    ],
+    "tempoGuidance": "Concentric ferm, revenire in 3 secunde; rotatia rapida fara control nu antreneaza nimic.",
+    "unilateral": true,
+    "substitutions": ["pallof-press", "side-plank", "turkish-get-up"]
+  },
+  {
+    "id": "garhammer-raise",
+    "name": "Garhammer Raise",
+    "aliases": ["ridicari de genunchi cu bascularea bazinului"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen"],
+    "secondaryMuscles": ["flexori sold", "oblici", "antebrate"],
+    "equipment": ["bara de tractiuni"],
+    "cues": [
+      "Porneste cu genunchii deja ridicati la 90 de grade",
+      "Ruleaza bazinul spre piept in partea de sus a miscarii",
+      "Coboara doar pana la pozitia de start, nu la verticala"
+    ],
+    "commonFaults": [
+      "Coborarea completa a picioarelor care muta lucrul pe flexori",
+      "Repetari rapide fara bascularea bazinului"
+    ],
+    "tempoGuidance": "Miscare scurta care traieste din tempo: 2011 cu bascularea tinuta sus.",
+    "unilateral": false,
+    "substitutions": ["hanging-leg-raise", "dead-bug", "cable-crunch"]
+  },
+  {
+    "id": "plank",
+    "name": "Plank",
+    "aliases": ["planca"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen"],
+    "secondaryMuscles": ["oblici", "fesieri", "deltoid anterior"],
+    "equipment": ["greutate corporala"],
+    "cues": [
+      "Coatele sub umeri, corp intr-o linie",
+      "Strange fesierii si basculeaza usor bazinul posterior",
+      "Impinge solul cu antebratele, nu te lasa in umeri"
+    ],
+    "commonFaults": [
+      "Soldurile cad si lombarii preiau tensiunea",
+      "Bazinul urca pentru a usura pozitia"
+    ],
+    "tempoGuidance": "Izometrie pura: seturi de 20-45 de secunde cu tensiune maxima bat minutele lalai.",
+    "unilateral": false,
+    "substitutions": ["ab-wheel", "dead-bug", "side-plank"]
+  },
+  {
+    "id": "side-plank",
+    "name": "Side Plank",
+    "aliases": ["planca laterala"],
+    "pattern": "core",
+    "primaryMuscles": ["oblici"],
+    "secondaryMuscles": ["abdomen", "fesieri", "adductori"],
+    "equipment": ["greutate corporala"],
+    "cues": [
+      "Cotul sub umar, corpul in linie dreapta",
+      "Impinge soldul sus si tine-l acolo",
+      "Nu lasa umarul de sprijin sa se scufunde"
+    ],
+    "commonFaults": [
+      "Soldul de jos cedeaza spre sol",
+      "Trunchiul se rasuceste in fata sau in spate"
+    ],
+    "tempoGuidance": "Izometrie pe timp, 20-40 de secunde pe parte, cu soldul sus pana la final.",
+    "unilateral": true,
+    "substitutions": ["pallof-press", "plank", "suitcase-carry"]
+  },
+  {
+    "id": "pallof-press",
+    "name": "Pallof Press",
+    "aliases": ["impins anti-rotatie la cablu"],
+    "pattern": "core",
+    "primaryMuscles": ["oblici", "abdomen"],
+    "secondaryMuscles": ["fesieri"],
+    "equipment": ["cablu", "banda"],
+    "cues": [
+      "Stai perpendicular pe scripete, manerul la piept",
+      "Intinde bratele in fata fara sa lasi trunchiul sa se roteasca",
+      "Tine pozitia intinsa, apoi revino controlat"
+    ],
+    "commonFaults": [
+      "Rotatia umerilor spre scripete",
+      "Baza prea ingusta care obliga compensari"
+    ],
+    "tempoGuidance": "Prescrie 2022: doua secunde afara, doua tinute, doua inapoi.",
+    "unilateral": true,
+    "substitutions": ["cable-woodchop", "side-plank", "plank"]
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead Bug",
+    "aliases": ["gandacul mort"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen"],
+    "secondaryMuscles": ["oblici", "flexori sold"],
+    "equipment": ["greutate corporala"],
+    "cues": [
+      "Lombarii presati in sol pe toata durata",
+      "Intinde bratul si piciorul opus simultan",
+      "Expira lung in timp ce membrele coboara"
+    ],
+    "commonFaults": [
+      "Lombarii se dezlipesc de sol la extensie",
+      "Miscari rapide fara coordonarea respiratiei"
+    ],
+    "tempoGuidance": "Lent prin definitie: 3 secunde pe extensie, revenire controlata, zero graba.",
+    "unilateral": true,
+    "substitutions": ["plank", "garhammer-raise", "pallof-press"]
+  },
+  {
+    "id": "cable-crunch",
+    "name": "Cable Crunch",
+    "aliases": ["crunch la cablu din genunchi"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen"],
+    "secondaryMuscles": ["oblici"],
+    "equipment": ["cablu"],
+    "cues": [
+      "In genunchi, franghia langa urechi",
+      "Ruleaza toracele spre bazin, coatele spre coapse",
+      "Bazinul ramane fix, doar coloana se flecteaza"
+    ],
+    "commonFaults": [
+      "Tragerea cu bratele in jos",
+      "Soldurile pistoneaza si fura miscarea"
+    ],
+    "tempoGuidance": "Tempo 2012 cu contractie tinuta; singurul exercitiu de abdomen usor de incarcat progresiv.",
+    "unilateral": false,
+    "substitutions": ["ab-wheel", "hanging-leg-raise", "garhammer-raise"]
+  },
+  {
+    "id": "dragon-flag",
+    "name": "Dragon Flag",
+    "aliases": ["steagul dragonului"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen"],
+    "secondaryMuscles": ["oblici", "dorsali", "fesieri"],
+    "equipment": ["banca", "greutate corporala"],
+    "cues": [
+      "Prinde banca deasupra capului si ridica tot corpul pe omoplati",
+      "Coboara corpul intins intr-o singura linie",
+      "Opreste inainte ca lombarii sa se arcuiasca"
+    ],
+    "commonFaults": [
+      "Frangerea din solduri care anuleaza exercitiul",
+      "Cadere libera in loc de coborare controlata"
+    ],
+    "tempoGuidance": "Excentric de 4-5 secunde pe repetare; daca nu poti controla coborarea, regreseaza la variante partiale.",
+    "unilateral": false,
+    "substitutions": ["ab-wheel", "hanging-leg-raise", "l-sit"]
+  },
+  {
+    "id": "l-sit",
+    "name": "L-Sit",
+    "aliases": ["mentinut in L la paralele"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen", "flexori sold"],
+    "secondaryMuscles": ["triceps", "cvadriceps"],
+    "equipment": ["paralele", "greutate corporala"],
+    "cues": [
+      "Impinge ferm in manere, umerii departe de urechi",
+      "Picioarele intinse si paralele cu solul",
+      "Tine genunchii blocati si varfurile intinse"
+    ],
+    "commonFaults": [
+      "Genunchii se indoaie pentru a scurta parghia",
+      "Umerii se scufunda intre manere"
+    ],
+    "tempoGuidance": "Acumuleaza timp izometric in seturi scurte: 5-15 secunde de pozitie perfecta.",
+    "unilateral": false,
+    "substitutions": ["hanging-leg-raise", "plank", "garhammer-raise"]
+  },
+  {
+    "id": "turkish-get-up",
+    "name": "Turkish Get-Up",
+    "aliases": ["ridicarea turceasca"],
+    "pattern": "core",
+    "primaryMuscles": ["abdomen", "oblici"],
+    "secondaryMuscles": ["deltoid anterior", "fesieri", "triceps", "rotatori externi"],
+    "equipment": ["kettlebell"],
+    "cues": [
+      "Ochii pe kettlebell pana ajungi in picioare",
+      "Bratul de sus vertical si blocat in fiecare etapa",
+      "Trece prin fiecare pozitie fara sa sari etape"
+    ],
+    "commonFaults": [
+      "Cotul se indoaie sub incarcatura",
+      "Graba prin pozitiile intermediare",
+      "Umarul incarcat nestabilizat"
+    ],
+    "tempoGuidance": "Fiecare repetare dureaza zeci de secunde prin natura ei; executa lent si dozat in repetari putine.",
+    "unilateral": true,
+    "substitutions": ["side-plank", "dead-bug", "overhead-carry"]
+  }
+]

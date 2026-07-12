@@ -1,0 +1,27 @@
+{
+  "slug": "cluster-5x5",
+  "name": "Cluster Training",
+  "goal": "strength",
+  "level": "advanced",
+  "daysPerWeek": [3, 4],
+  "phaseWeeks": 3,
+  "methodSummary": "5 seturi x 5 repetari-cluster la 87-90% 1RM: fiecare repetare e separata de 10-15s pauza cu bara in rack. Permite tonaj aproape maximal cu tehnica perfecta pe fiecare repetare.",
+  "parameters": {
+    "repRange": "5x(5x1)",
+    "tempoDefault": "3010",
+    "restSeconds": 180,
+    "pairing": "station",
+    "progressionRule": "Cand toate cele 25 de repetari sunt curate, +2%. Micro-timer 15s intre repetari este obligatoriu."
+  },
+  "sampleWorkouts": [
+    {
+      "name": "Squat focus",
+      "type": "cluster",
+      "slots": [
+        { "block": "A", "exercise": "back-squat", "sets": 5, "tempo": "3010", "restSeconds": 180, "clusterScheme": { "repsPerCluster": 5, "intraRestSeconds": 15 }, "intensityNote": "87-90% 1RM" },
+        { "block": "B1", "exercise": "front-squat", "sets": 3, "repRangeMin": 4, "repRangeMax": 6, "tempo": "3010", "restSeconds": 120 },
+        { "block": "B2", "exercise": "lying-leg-curl", "sets": 3, "repRangeMin": 6, "repRangeMax": 8, "tempo": "4010", "restSeconds": 120 }
+      ]
+    }
+  ]
+}

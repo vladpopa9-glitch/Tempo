@@ -1,0 +1,30 @@
+{
+  "slug": "six-twelve-twentyfive",
+  "name": "6-12-25",
+  "goal": "fat_loss",
+  "level": "advanced",
+  "daysPerWeek": [3, 4],
+  "phaseWeeks": 3,
+  "methodSummary": "Tri-set pe aceeasi grupa: 6 rep greu -> 12 rep mediu -> 25 rep usor, cu 10s intre exercitii. Recruteaza toate tipurile de fibre si produce cea mai mare acumulare de lactat per unitate de timp. 2 grupe musculare per sesiune.",
+  "parameters": {
+    "repRange": "6/12/25",
+    "tempoDefault": "4010/3010/2010",
+    "restSeconds": 10,
+    "pairing": "tri_set",
+    "progressionRule": "Pauza intre tri-seturi: 180s. Creste greutatea pe segmentul de 6 cand toate rundele sunt complete."
+  },
+  "sampleWorkouts": [
+    {
+      "name": "Picioare (quad + hinge)",
+      "type": "tri_set",
+      "slots": [
+        { "block": "A1", "exercise": "back-squat", "sets": 3, "repRangeMin": 6, "repRangeMax": 6, "tempo": "4010", "restSeconds": 10 },
+        { "block": "A2", "exercise": "leg-press", "sets": 3, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3010", "restSeconds": 10 },
+        { "block": "A3", "exercise": "leg-extension", "sets": 3, "repRangeMin": 25, "repRangeMax": 25, "tempo": "2010", "restSeconds": 180, "intensityNote": "180s dupa A3, apoi reia runda" },
+        { "block": "B1", "exercise": "romanian-deadlift", "sets": 3, "repRangeMin": 6, "repRangeMax": 6, "tempo": "4010", "restSeconds": 10 },
+        { "block": "B2", "exercise": "lying-leg-curl", "sets": 3, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3010", "restSeconds": 10 },
+        { "block": "B3", "exercise": "back-extension-45", "sets": 3, "repRangeMin": 25, "repRangeMax": 25, "tempo": "2010", "restSeconds": 180 }
+      ]
+    }
+  ]
+}

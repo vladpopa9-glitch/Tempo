@@ -1,0 +1,172 @@
+[
+  {
+    "id": "chin-up-supinated",
+    "name": "Chin-Up",
+    "aliases": ["tractiuni cu priza supinata"],
+    "pattern": "pull_v",
+    "primaryMuscles": ["dorsali", "biceps"],
+    "secondaryMuscles": ["romboizi", "trapez inferior", "antebrate", "abdomen"],
+    "equipment": ["bara de tractiuni"],
+    "cues": [
+      "Priza supinata la latimea umerilor",
+      "Porneste din atarnare completa, omoplatii activati",
+      "Trage barbia peste bara fara balans",
+      "Coboara controlat pana la extensie totala"
+    ],
+    "commonFaults": [
+      "Kipping sau balans din solduri",
+      "Cursa scurtata sus si jos",
+      "Gatul intins pentru a pacali barbia peste bara"
+    ],
+    "tempoGuidance": "Referinta pentru tempo la tractiuni: 4010 sau 3110; greutatea aditionala se logheaza ca incarcatura.",
+    "unilateral": false,
+    "substitutions": ["lat-pulldown-supinated", "neutral-grip-chin-up", "pull-up-pronated"]
+  },
+  {
+    "id": "pull-up-pronated",
+    "name": "Pull-Up",
+    "aliases": ["tractiuni cu priza pronata"],
+    "pattern": "pull_v",
+    "primaryMuscles": ["dorsali"],
+    "secondaryMuscles": ["biceps", "romboizi", "trapez inferior", "antebrate"],
+    "equipment": ["bara de tractiuni"],
+    "cues": [
+      "Priza pronata putin mai larga decat umerii",
+      "Trage coatele in jos spre coaste",
+      "Pieptul spre bara, nu barbia intinsa"
+    ],
+    "commonFaults": [
+      "Umerii raman ridicati la start",
+      "Jumatati de repetari la oboseala"
+    ],
+    "tempoGuidance": "Tempo 3010 standard; adauga incarcatura in loc sa scurtezi excentricul.",
+    "unilateral": false,
+    "substitutions": ["lat-pulldown-pronated", "chin-up-supinated", "neutral-grip-chin-up"]
+  },
+  {
+    "id": "neutral-grip-chin-up",
+    "name": "Neutral-Grip Chin-Up",
+    "aliases": ["tractiuni cu priza neutra"],
+    "pattern": "pull_v",
+    "primaryMuscles": ["dorsali", "biceps"],
+    "secondaryMuscles": ["romboizi", "antebrate", "trapez inferior"],
+    "equipment": ["bara de tractiuni"],
+    "cues": [
+      "Palmele fata in fata pe manerele paralele",
+      "Trage pana barbia depaseste manerele",
+      "Extensie completa a bratelor jos"
+    ],
+    "commonFaults": [
+      "Coatele se evazeaza in loc sa coboare",
+      "Repetari cu ricoseu din partea de jos"
+    ],
+    "tempoGuidance": "Priza cea mai prietenoasa cu coatele; suporta 4010 si volume mari fara iritatie.",
+    "unilateral": false,
+    "substitutions": ["lat-pulldown-neutral", "chin-up-supinated", "pull-up-pronated"]
+  },
+  {
+    "id": "lat-pulldown-supinated",
+    "name": "Supinated Lat Pulldown",
+    "aliases": ["tras la helcometru cu priza supinata"],
+    "pattern": "pull_v",
+    "primaryMuscles": ["dorsali", "biceps"],
+    "secondaryMuscles": ["romboizi", "trapez inferior", "antebrate"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Fixeaza coapsele sub pernita",
+      "Trage bara la claviculele superioare",
+      "Trunchi usor inclinat pe spate, fix"
+    ],
+    "commonFaults": [
+      "Balans amplu al trunchiului",
+      "Bara trasa in spatele capului cu priza supinata"
+    ],
+    "tempoGuidance": "Alternativa scalabila la tractiuni pentru tempo stricte: 4010 cu incarcatura precisa.",
+    "unilateral": false,
+    "substitutions": ["chin-up-supinated", "lat-pulldown-neutral", "lat-pulldown-pronated"]
+  },
+  {
+    "id": "lat-pulldown-pronated",
+    "name": "Pronated Lat Pulldown",
+    "aliases": ["tras la helcometru cu priza pronata"],
+    "pattern": "pull_v",
+    "primaryMuscles": ["dorsali"],
+    "secondaryMuscles": ["biceps", "romboizi", "trapez inferior"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Priza pronata medie spre larga",
+      "Condu miscarea din coate, nu din maini",
+      "Controleaza revenirea pana la intinderea completa a dorsalilor"
+    ],
+    "commonFaults": [
+      "Tragere cu bicepsul, coatele in fata",
+      "Umerii urca la revenire"
+    ],
+    "tempoGuidance": "Tempo 3011 cu pauza scurta jos consolideaza contractia dorsalilor.",
+    "unilateral": false,
+    "substitutions": ["pull-up-pronated", "lat-pulldown-neutral", "lat-pulldown-supinated"]
+  },
+  {
+    "id": "lat-pulldown-neutral",
+    "name": "Neutral-Grip Lat Pulldown",
+    "aliases": ["tras la helcometru cu priza neutra"],
+    "pattern": "pull_v",
+    "primaryMuscles": ["dorsali"],
+    "secondaryMuscles": ["biceps", "romboizi", "antebrate"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Maner paralel, palmele fata in fata",
+      "Trage spre partea de sus a pieptului",
+      "Tine pieptul sus pe toata cursa"
+    ],
+    "commonFaults": [
+      "Trunchiul se lasa pe spate progresiv",
+      "Cursa incompleta sus"
+    ],
+    "tempoGuidance": "Confortabil pentru serii lungi la 3010; potrivit si pentru excentrice de 5 secunde.",
+    "unilateral": false,
+    "substitutions": ["neutral-grip-chin-up", "lat-pulldown-pronated", "lat-pulldown-supinated"]
+  },
+  {
+    "id": "sternum-chin-up",
+    "name": "Sternum Chin-Up",
+    "aliases": ["tractiuni cu pieptul la bara"],
+    "pattern": "pull_v",
+    "primaryMuscles": ["dorsali", "romboizi"],
+    "secondaryMuscles": ["biceps", "trapez inferior", "deltoid posterior"],
+    "equipment": ["bara de tractiuni"],
+    "cues": [
+      "Lasa-te pe spate in timpul tragerii",
+      "Adu sternul la bara, nu doar barbia",
+      "Arcuieste toracele spre bara in punctul de sus"
+    ],
+    "commonFaults": [
+      "Tractiune verticala obisnuita fara inclinarea trunchiului",
+      "Balans folosit pentru a atinge bara"
+    ],
+    "tempoGuidance": "Varianta avansata; tempo 3010 cu repetari putine si tehnica nenegociabila.",
+    "unilateral": false,
+    "substitutions": ["chin-up-supinated", "pull-up-pronated", "inverted-row"]
+  },
+  {
+    "id": "scapular-pull-up",
+    "name": "Scapular Pull-Up",
+    "aliases": ["tractiuni scapulare"],
+    "pattern": "pull_v",
+    "primaryMuscles": ["trapez inferior", "dorsali"],
+    "secondaryMuscles": ["romboizi", "antebrate"],
+    "equipment": ["bara de tractiuni"],
+    "cues": [
+      "Atarna cu bratele complet intinse",
+      "Coboara omoplatii fara sa indoi coatele",
+      "Tine pozitia sus o secunda, apoi revino"
+    ],
+    "commonFaults": [
+      "Indoirea coatelor transforma miscarea in tractiune partiala",
+      "Amplitudine minima executata in graba"
+    ],
+    "tempoGuidance": "Miscarea e scurta, deci pauza conteaza: 2012 cu varf de contractie tinut.",
+    "unilateral": false,
+    "substitutions": ["pull-up-pronated", "neutral-grip-chin-up", "face-pull"]
+  }
+]

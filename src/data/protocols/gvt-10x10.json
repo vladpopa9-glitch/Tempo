@@ -1,0 +1,28 @@
+{
+  "slug": "gvt-10x10",
+  "name": "German Volume Training (10x10)",
+  "goal": "hypertrophy",
+  "level": "intermediate",
+  "daysPerWeek": [3, 4, 5],
+  "phaseWeeks": 4,
+  "methodSummary": "10 seturi x 10 repetari la ~60% 1RM pe o pereche antagonista, aceeasi greutate la toate seturile. Volumul brutal pe un singur pattern forteaza hipertrofia. Se schimba dupa 6 antrenamente per grupa.",
+  "parameters": {
+    "repRange": "10",
+    "tempoDefault": "4010",
+    "restSeconds": 90,
+    "pairing": "antagonist",
+    "progressionRule": "Cand finalizezi 10x10 complet, +4-5% greutate. NU merge la esec pe primele seturi."
+  },
+  "sampleWorkouts": [
+    {
+      "name": "Piept + Spate",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "bench-press", "sets": 10, "repRangeMin": 10, "repRangeMax": 10, "tempo": "4010", "restSeconds": 90, "intensityNote": "~60% 1RM, aceeasi greutate toate seturile" },
+        { "block": "A2", "exercise": "chin-up-supinated", "sets": 10, "repRangeMin": 10, "repRangeMax": 10, "tempo": "4010", "restSeconds": 90 },
+        { "block": "B1", "exercise": "incline-db-fly", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3010", "restSeconds": 60 },
+        { "block": "B2", "exercise": "one-arm-db-row", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3011", "restSeconds": 60 }
+      ]
+    }
+  ]
+}

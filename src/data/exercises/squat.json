@@ -1,0 +1,259 @@
+[
+  {
+    "id": "back-squat",
+    "name": "Back Squat",
+    "aliases": ["genuflexiune cu bara pe spate"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "adductori", "erectori spinali"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Strange bara si creeaza tensiune in spate inainte de coborare",
+      "Impinge genunchii peste varfuri, pe directia degetelor",
+      "Coboara controlat sub paralela, fara sa pierzi pozitia trunchiului",
+      "Impinge podeaua cu toata talpa"
+    ],
+    "commonFaults": [
+      "Calcaiele se ridica de pe sol",
+      "Genunchii cad spre interior la urcare",
+      "Trunchiul se apleaca excesiv si soldurile urca primele"
+    ],
+    "tempoGuidance": "Raspunde excelent la excentric controlat de tip 4010 sau 3210; pauza jos elimina ricoseul.",
+    "unilateral": false,
+    "substitutions": ["front-squat", "safety-bar-squat", "box-squat"]
+  },
+  {
+    "id": "front-squat",
+    "name": "Front Squat",
+    "aliases": ["genuflexiune cu bara in fata"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["erectori spinali", "abdomen", "adductori"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Tine coatele sus pe toata miscarea",
+      "Mentine trunchiul vertical si pieptul ridicat",
+      "Coboara complet, genunchii merg inainte peste varfuri"
+    ],
+    "commonFaults": [
+      "Coatele cad si bara ruleaza de pe umeri",
+      "Trunchiul se inclina in fata la iesirea din adancime",
+      "Adancime incompleta"
+    ],
+    "tempoGuidance": "Tolereaza bine tempo 3010 sau 4010; excentricul lung intareste pozitia trunchiului.",
+    "unilateral": false,
+    "substitutions": ["back-squat", "zercher-squat", "goblet-squat"]
+  },
+  {
+    "id": "leg-press",
+    "name": "Leg Press",
+    "aliases": ["presa de picioare"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "adductori"],
+    "equipment": ["aparat"],
+    "cues": [
+      "Tine lombarii lipiti de spatar pe toata cursa",
+      "Coboara pana unde bazinul ramane fix",
+      "Impinge prin toata talpa, nu doar prin varfuri"
+    ],
+    "commonFaults": [
+      "Bazinul se ruleaza de pe spatar la coborare",
+      "Cursa scurta cu incarcatura mare",
+      "Genunchii se blocheaza violent sus"
+    ],
+    "tempoGuidance": "Ideal pentru tempo lente tip 4010 sau 5010, fiind stabil si fara cerinte de echilibru.",
+    "unilateral": false,
+    "substitutions": ["hack-squat", "smith-machine-squat", "belt-squat"]
+  },
+  {
+    "id": "goblet-squat",
+    "name": "Goblet Squat",
+    "aliases": ["genuflexiune cu gantera la piept"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["abdomen", "adductori"],
+    "equipment": ["gantere", "kettlebell"],
+    "cues": [
+      "Tine greutatea lipita de piept",
+      "Coboara intre genunchi, cu coatele pe interiorul lor",
+      "Ramai cu trunchiul vertical"
+    ],
+    "commonFaults": [
+      "Greutatea se departeaza de corp si trage trunchiul in fata",
+      "Calcaiele se ridica in adancime"
+    ],
+    "tempoGuidance": "Excelent pentru tempo 3010 la incepatori; incarcatura limitata cere excentric lung pentru stimul.",
+    "unilateral": false,
+    "substitutions": ["front-squat", "leg-press", "split-squat"]
+  },
+  {
+    "id": "safety-bar-squat",
+    "name": "Safety Bar Squat",
+    "aliases": ["genuflexiune cu bara safety"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["erectori spinali", "ischiogambieri"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Lasa manerele sa stea relaxate, nu trage de ele",
+      "Mentine trunchiul cat mai vertical",
+      "Impinge constant in sus, bara vrea sa te aplece"
+    ],
+    "commonFaults": [
+      "Trunchiul cedeaza in fata la mijlocul urcarii",
+      "Adancime inconsecventa intre repetari"
+    ],
+    "tempoGuidance": "Suporta bine 4010; centrul de greutate deplasat anterior face excentricul lent foarte productiv.",
+    "unilateral": false,
+    "substitutions": ["back-squat", "front-squat", "box-squat"]
+  },
+  {
+    "id": "hack-squat",
+    "name": "Hack Squat",
+    "aliases": ["genuflexiune la aparat hack"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps"],
+    "secondaryMuscles": ["fesieri", "adductori"],
+    "equipment": ["aparat"],
+    "cues": [
+      "Lipeste spatele de spatar si nu-l dezlipi",
+      "Coboara adanc, genunchii inainte",
+      "Controleaza ultimul sfert al coborarii"
+    ],
+    "commonFaults": [
+      "Calcaiele se ridica de pe platforma",
+      "Cursa scurta sus, fara adancime reala"
+    ],
+    "tempoGuidance": "Aparatul permite tempo agresive pe excentric, 4010 sau 5010, fara risc tehnic.",
+    "unilateral": false,
+    "substitutions": ["leg-press", "smith-machine-squat", "cyclist-squat"]
+  },
+  {
+    "id": "zercher-squat",
+    "name": "Zercher Squat",
+    "aliases": ["genuflexiune cu bara in coate"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["erectori spinali", "abdomen", "biceps"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Prinde bara in indoitura coatelor, pumnii uniti",
+      "Tine coatele sus si pieptul mandru",
+      "Coboara intre genunchi, adanc"
+    ],
+    "commonFaults": [
+      "Bara aluneca pe antebrate cand coatele coboara",
+      "Spatele se rotunjeste sub incarcatura frontala"
+    ],
+    "tempoGuidance": "Functioneaza bine cu 3010; disconfortul pozitiei limiteaza pauzele lungi jos.",
+    "unilateral": false,
+    "substitutions": ["front-squat", "goblet-squat", "safety-bar-squat"]
+  },
+  {
+    "id": "box-squat",
+    "name": "Box Squat",
+    "aliases": ["genuflexiune pe cutie"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "erectori spinali"],
+    "equipment": ["bara", "rack", "cutie"],
+    "cues": [
+      "Aseaza-te controlat pe cutie, nu te prabusi",
+      "Mentine tensiunea in picioare cand stai pe cutie",
+      "Pleaca de pe cutie fara balans al trunchiului"
+    ],
+    "commonFaults": [
+      "Cadere libera pe cutie in ultimii centimetri",
+      "Relaxare completa pe cutie urmata de ricoseu",
+      "Cutie prea inalta pentru obiectiv"
+    ],
+    "tempoGuidance": "Pauza pe cutie se prescrie natural ca 3210 sau 3310; elimina complet reflexul de intindere.",
+    "unilateral": false,
+    "substitutions": ["back-squat", "pause-squat", "safety-bar-squat"]
+  },
+  {
+    "id": "pause-squat",
+    "name": "Pause Squat",
+    "aliases": ["genuflexiune cu pauza jos"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["adductori", "erectori spinali"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Ramai rigid in pozitia de jos, fara sa te asezi pe glezne",
+      "Numara pauza complet inainte sa urci",
+      "Urca fara balans, doar din picioare"
+    ],
+    "commonFaults": [
+      "Pauza scurtata sub oboseala",
+      "Pierderea tensiunii trunchiului in timpul pauzei"
+    ],
+    "tempoGuidance": "Definitia exercitiului sta in cifra a doua: 32X0 sau 43X0, cu concentric hotarat dupa pauza.",
+    "unilateral": false,
+    "substitutions": ["back-squat", "box-squat", "front-squat"]
+  },
+  {
+    "id": "smith-machine-squat",
+    "name": "Smith Machine Squat",
+    "aliases": ["genuflexiune la aparat Smith"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["ischiogambieri", "adductori"],
+    "equipment": ["aparat"],
+    "cues": [
+      "Pozitioneaza talpile usor in fata barei",
+      "Coboara pe traiectoria fixa fara sa lupti cu ea",
+      "Impinge uniform prin ambele picioare"
+    ],
+    "commonFaults": [
+      "Talpi prea aproape de bara, genunchii preiau tot stresul",
+      "Adancime redusa compensata cu incarcatura"
+    ],
+    "tempoGuidance": "Traiectoria ghidata il face potrivit pentru excentrice foarte lente, 5010 si mai sus.",
+    "unilateral": false,
+    "substitutions": ["hack-squat", "leg-press", "back-squat"]
+  },
+  {
+    "id": "belt-squat",
+    "name": "Belt Squat",
+    "aliases": ["genuflexiune cu centura la aparat"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps", "fesieri"],
+    "secondaryMuscles": ["adductori", "gambe"],
+    "equipment": ["aparat"],
+    "cues": [
+      "Lasa soldurile sa coboare vertical",
+      "Tine trunchiul inalt, incarcatura e pe bazin",
+      "Impinge prin calcaie la urcare"
+    ],
+    "commonFaults": [
+      "Aplecare inutila a trunchiului in fata",
+      "Cursa scurta din teama de echilibru"
+    ],
+    "tempoGuidance": "Fara incarcare axiala, suporta volume mari la tempo 3010 sau 4010 chiar in zilele grele.",
+    "unilateral": false,
+    "substitutions": ["leg-press", "hack-squat", "goblet-squat"]
+  },
+  {
+    "id": "cyclist-squat",
+    "name": "Cyclist Squat",
+    "aliases": ["genuflexiune cu calcaiele ridicate"],
+    "pattern": "squat",
+    "primaryMuscles": ["cvadriceps"],
+    "secondaryMuscles": ["fesieri", "adductori"],
+    "equipment": ["bara", "rack", "disc"],
+    "cues": [
+      "Aseaza calcaiele pe discuri sau pana inclinata",
+      "Tine genunchii inainte cat mai mult",
+      "Coboara complet, fesele aproape de calcaie"
+    ],
+    "commonFaults": [
+      "Soldurile fug in spate si anuleaza scopul exercitiului",
+      "Stanta ingusta abandonata sub oboseala"
+    ],
+    "tempoGuidance": "Instrument clasic de izolare a cvadricepsului prin tempo: 4010 cu incarcatura moderata.",
+    "unilateral": false,
+    "substitutions": ["front-squat", "hack-squat", "leg-extension"]
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "id": "bench-press",
+    "name": "Bench Press",
+    "aliases": ["impins la banca orizontala", "impins culcat"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept", "triceps"],
+    "secondaryMuscles": ["deltoid anterior"],
+    "equipment": ["bara", "banca", "rack"],
+    "cues": [
+      "Strange omoplatii si tine-i lipiti de banca",
+      "Coboara bara controlat pe partea de jos a pieptului",
+      "Impinge cu picioarele in sol si bara pe traiectorie usor oblica",
+      "Coatele la circa 45 de grade fata de trunchi"
+    ],
+    "commonFaults": [
+      "Ricoseu pe piept",
+      "Coatele evazate la 90 de grade",
+      "Fesele se ridica de pe banca"
+    ],
+    "tempoGuidance": "Clasic pentru 3010 sau 40X0; pauza pe piept tip 32X0 elimina ricoseul si intareste startul.",
+    "unilateral": false,
+    "substitutions": ["db-flat-press", "incline-bench-press", "machine-chest-press"]
+  },
+  {
+    "id": "incline-bench-press",
+    "name": "Incline Bench Press",
+    "aliases": ["impins la banca inclinata"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept", "deltoid anterior"],
+    "secondaryMuscles": ["triceps"],
+    "equipment": ["bara", "banca", "rack"],
+    "cues": [
+      "Inclinatie de 30-45 de grade",
+      "Coboara bara spre claviculele superioare",
+      "Mentine omoplatii stransi pe spatar"
+    ],
+    "commonFaults": [
+      "Traiectorie prea joasa, spre abdomen",
+      "Umerii se ridica de pe banca la blocare"
+    ],
+    "tempoGuidance": "Raspunde bine la 3010 si 4010; pieptul superior beneficiaza de excentric accentuat.",
+    "unilateral": false,
+    "substitutions": ["incline-db-press", "bench-press", "machine-chest-press"]
+  },
+  {
+    "id": "incline-db-press",
+    "name": "Incline DB Press",
+    "aliases": ["impins cu gantere la banca inclinata"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept", "deltoid anterior"],
+    "secondaryMuscles": ["triceps"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Coboara ganterele larg, pana la nivelul pieptului sau usor sub",
+      "Pastreaza incheieturile deasupra coatelor",
+      "Impinge usor convergent, fara sa ciocnesti ganterele sus"
+    ],
+    "commonFaults": [
+      "Cursa scurtata jos",
+      "Ganterele deriveaza spre exterior in timpul seriei"
+    ],
+    "tempoGuidance": "Ganterele permit cursa completa, deci 4010 produce stimul mare la incarcaturi moderate.",
+    "unilateral": false,
+    "substitutions": ["incline-bench-press", "db-flat-press", "incline-db-fly"]
+  },
+  {
+    "id": "close-grip-bench-press",
+    "name": "Close-Grip Bench Press",
+    "aliases": ["impins cu priza ingusta"],
+    "pattern": "push_h",
+    "primaryMuscles": ["triceps", "piept"],
+    "secondaryMuscles": ["deltoid anterior"],
+    "equipment": ["bara", "banca", "rack"],
+    "cues": [
+      "Priza la latimea umerilor, nu mai ingusta",
+      "Tine coatele aproape de trunchi la coborare",
+      "Blocheaza ferm cu tricepsul sus"
+    ],
+    "commonFaults": [
+      "Priza exagerat de ingusta care streseaza incheieturile",
+      "Coatele se evazeaza si preia pieptul"
+    ],
+    "tempoGuidance": "Tempo 3110 cu scurta oprire jos incarca tricepsul fara ricoseu.",
+    "unilateral": false,
+    "substitutions": ["bench-press", "dips", "floor-press"]
+  },
+  {
+    "id": "dips",
+    "name": "Dips",
+    "aliases": ["flotari la paralele"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept", "triceps"],
+    "secondaryMuscles": ["deltoid anterior"],
+    "equipment": ["paralele", "greutate corporala"],
+    "cues": [
+      "Coboara pana bratul e paralel cu solul sau usor sub",
+      "Inclina trunchiul in fata pentru piept, vertical pentru triceps",
+      "Blocheaza coatele complet sus"
+    ],
+    "commonFaults": [
+      "Adancime insuficienta",
+      "Umerii se ridica spre urechi jos",
+      "Balans al picioarelor pentru avant"
+    ],
+    "tempoGuidance": "Excentricul lent 4010 e foarte productiv; adauga incarcatura doar cu tehnica stabila.",
+    "unilateral": false,
+    "substitutions": ["close-grip-bench-press", "push-up", "decline-bench-press"]
+  },
+  {
+    "id": "push-up",
+    "name": "Push-Up",
+    "aliases": ["flotari"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept", "triceps"],
+    "secondaryMuscles": ["deltoid anterior", "abdomen"],
+    "equipment": ["greutate corporala"],
+    "cues": [
+      "Corp rigid din calcaie pana in crestet",
+      "Coboara pieptul pana aproape de sol",
+      "Impinge solul departandu-l de tine"
+    ],
+    "commonFaults": [
+      "Soldurile cad sau se ridica",
+      "Cursa scurta cu gatul intins in fata"
+    ],
+    "tempoGuidance": "Instrument excelent pentru tempo: 4010 sau 3111 transforma un exercitiu usor in stimul real.",
+    "unilateral": false,
+    "substitutions": ["db-flat-press", "dips", "machine-chest-press"]
+  },
+  {
+    "id": "incline-db-fly",
+    "name": "Incline DB Fly",
+    "aliases": ["fluturari cu gantere la banca inclinata"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept"],
+    "secondaryMuscles": ["deltoid anterior", "biceps"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Coatele usor indoite si fixe pe toata cursa",
+      "Deschide larg pana simti intinderea in piept",
+      "Inchide pe acelasi arc, ca si cum ai imbratisa un butoi"
+    ],
+    "commonFaults": [
+      "Transformarea in impins prin indoirea coatelor",
+      "Coborare peste amplitudinea controlabila"
+    ],
+    "tempoGuidance": "Exercitiu de intindere sub tensiune: 3010 sau 4010, niciodata balistic jos.",
+    "unilateral": false,
+    "substitutions": ["cable-fly", "incline-db-press", "machine-chest-press"]
+  },
+  {
+    "id": "db-flat-press",
+    "name": "Flat DB Press",
+    "aliases": ["impins cu gantere la banca orizontala"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept", "triceps"],
+    "secondaryMuscles": ["deltoid anterior"],
+    "equipment": ["gantere", "banca"],
+    "cues": [
+      "Coboara ganterele pana sub nivelul pieptului",
+      "Antebratele verticale sub gantere",
+      "Impinge convergent spre mijlocul pieptului"
+    ],
+    "commonFaults": [
+      "Amplitudine asimetrica intre brate",
+      "Pierderea retractiei omoplatilor"
+    ],
+    "tempoGuidance": "Suporta tot spectrul, de la 40X0 pentru acumulare la 20X0 pentru intensificare.",
+    "unilateral": false,
+    "substitutions": ["bench-press", "incline-db-press", "machine-chest-press"]
+  },
+  {
+    "id": "decline-bench-press",
+    "name": "Decline Bench Press",
+    "aliases": ["impins la banca declinata"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept", "triceps"],
+    "secondaryMuscles": ["deltoid anterior"],
+    "equipment": ["bara", "banca", "rack"],
+    "cues": [
+      "Ancoreaza picioarele ferm in suporti",
+      "Coboara bara pe partea inferioara a pieptului",
+      "Cursa scurta si directa, controleaza blocarea"
+    ],
+    "commonFaults": [
+      "Ricoseu accentuat de cursa scurta",
+      "Pierderea contactului capului cu banca"
+    ],
+    "tempoGuidance": "Cursa scurta cere excentric deliberat, 3110, altfel devine doar ego lifting.",
+    "unilateral": false,
+    "substitutions": ["bench-press", "dips", "db-flat-press"]
+  },
+  {
+    "id": "cable-fly",
+    "name": "Cable Fly",
+    "aliases": ["fluturari la cablu"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept"],
+    "secondaryMuscles": ["deltoid anterior"],
+    "equipment": ["cablu"],
+    "cues": [
+      "Pas in fata, tensiune in cabluri inainte de start",
+      "Arc larg cu coatele semi-fixe",
+      "Strange pieptul cand mainile se ating"
+    ],
+    "commonFaults": [
+      "Impingere in loc de arc",
+      "Trunchiul se apleaca pentru a trisa greutatea"
+    ],
+    "tempoGuidance": "Tensiunea continua a cablului valorifica 3011 cu pauza in contractie.",
+    "unilateral": false,
+    "substitutions": ["incline-db-fly", "machine-chest-press", "push-up"]
+  },
+  {
+    "id": "machine-chest-press",
+    "name": "Machine Chest Press",
+    "aliases": ["impins la aparat pentru piept"],
+    "pattern": "push_h",
+    "primaryMuscles": ["piept", "triceps"],
+    "secondaryMuscles": ["deltoid anterior"],
+    "equipment": ["aparat"],
+    "cues": [
+      "Regleaza scaunul ca manerele sa fie la nivelul pieptului",
+      "Impinge fara sa dezlipesti omoplatii de spatar",
+      "Lasa cursa sa vina complet inapoi sub control"
+    ],
+    "commonFaults": [
+      "Scaun reglat gresit, umerii preiau stresul",
+      "Blocare violenta a coatelor"
+    ],
+    "tempoGuidance": "Stabilitatea aparatului il face candidat ideal pentru 4010 si serii duse aproape de cedare.",
+    "unilateral": false,
+    "substitutions": ["db-flat-press", "bench-press", "push-up"]
+  },
+  {
+    "id": "floor-press",
+    "name": "Floor Press",
+    "aliases": ["impins de pe podea"],
+    "pattern": "push_h",
+    "primaryMuscles": ["triceps", "piept"],
+    "secondaryMuscles": ["deltoid anterior"],
+    "equipment": ["bara", "rack"],
+    "cues": [
+      "Coboara pana tricepsul atinge complet podeaua",
+      "Opreste o clipa fara sa relaxezi bratele",
+      "Impinge exploziv din pozitia moarta"
+    ],
+    "commonFaults": [
+      "Ricoseu al coatelor din podea",
+      "Coborare necontrolata"
+    ],
+    "tempoGuidance": "Pauza jos e naturala, prescrie 21X0 sau 31X0 cu start hotarat de pe podea.",
+    "unilateral": false,
+    "substitutions": ["close-grip-bench-press", "bench-press", "db-flat-press"]
+  }
+]

@@ -1,0 +1,187 @@
+{
+  "name": "Recomp 12S — 4 zile",
+  "goal": "recomp",
+  "daysPerWeek": 4,
+  "sourceTemplateSlug": "recomp-12s",
+  "workouts": [
+    {
+      "name": "F1 A — Lower 1 (GBC, S1-3)",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "back-squat", "sets": 4, "repRangeMin": 10, "repRangeMax": 12, "tempo": "4010", "restSeconds": 60, "intensityNote": "bara la ceafa" },
+        { "block": "A2", "exercise": "lying-leg-curl", "sets": 4, "repRangeMin": 10, "repRangeMax": 12, "tempo": "4010", "restSeconds": 60, "intensityNote": "varfuri spre tibie" },
+        { "block": "B1", "exercise": "bulgarian-split-squat", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3010", "restSeconds": 60, "intensityNote": "gantere, pe picior" },
+        { "block": "B2", "exercise": "romanian-deadlift", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "4010", "restSeconds": 60 },
+        { "block": "C1", "exercise": "standing-calf-raise", "sets": 3, "repRangeMin": 12, "repRangeMax": 15, "tempo": "2210", "restSeconds": 45 },
+        { "block": "C2", "exercise": "ab-wheel", "sets": 3, "repRangeMin": 12, "repRangeMax": 15, "tempo": "3010", "restSeconds": 45, "intensityNote": "sau Garhammer Raise" }
+      ]
+    },
+    {
+      "name": "F1 B — Upper 1 (GBC, S1-3)",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "incline-db-press", "sets": 4, "repRangeMin": 10, "repRangeMax": 12, "tempo": "4010", "restSeconds": 60, "intensityNote": "banca la 30 grade" },
+        { "block": "A2", "exercise": "chin-up-supinated", "sets": 4, "repRangeMin": 10, "repRangeMax": 12, "tempo": "4010", "restSeconds": 60, "intensityNote": "lestat daca faci >12" },
+        { "block": "B1", "exercise": "seated-cable-row", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3011", "restSeconds": 60, "intensityNote": "priza neutra" },
+        { "block": "B2", "exercise": "dips", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3110", "restSeconds": 60, "intensityNote": "sau DB Flat Press" },
+        { "block": "C1", "exercise": "incline-lateral-raise", "sets": 3, "repRangeMin": 12, "repRangeMax": 15, "tempo": "2010", "restSeconds": 45 },
+        { "block": "C2", "exercise": "external-rotation-elbow", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3010", "restSeconds": 45 }
+      ]
+    },
+    {
+      "name": "F1 C — Lower 2 (GBC, S1-3)",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "front-squat", "sets": 4, "repRangeMin": 8, "repRangeMax": 10, "tempo": "4010", "restSeconds": 60 },
+        { "block": "A2", "exercise": "seated-leg-curl", "sets": 4, "repRangeMin": 8, "repRangeMax": 10, "tempo": "4010", "restSeconds": 60, "intensityNote": "sau Nordic Leg Curl" },
+        { "block": "B1", "exercise": "walking-lunge", "sets": 3, "repRangeMin": 12, "repRangeMax": 12, "tempo": "2010", "restSeconds": 60, "intensityNote": "gantere, 12 pasi pe picior" },
+        { "block": "B2", "exercise": "back-extension-45", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3012", "restSeconds": 60, "intensityNote": "disc la piept" },
+        { "block": "C1", "exercise": "seated-calf-raise", "sets": 3, "repRangeMin": 15, "repRangeMax": 20, "tempo": "2110", "restSeconds": 45 },
+        { "block": "C2", "exercise": "cable-woodchop", "sets": 3, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3010", "restSeconds": 45, "intensityNote": "12 pe parte" }
+      ]
+    },
+    {
+      "name": "F1 D — Upper 2 (GBC, S1-3)",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "military-press", "sets": 4, "repRangeMin": 8, "repRangeMax": 10, "tempo": "4010", "restSeconds": 60, "intensityNote": "cu bara, in picioare" },
+        { "block": "A2", "exercise": "pull-up-pronated", "sets": 4, "repRangeMin": 8, "repRangeMax": 10, "tempo": "4010", "restSeconds": 60, "intensityNote": "priza lata" },
+        { "block": "B1", "exercise": "one-arm-db-row", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3011", "restSeconds": 60 },
+        { "block": "B2", "exercise": "close-grip-bench-press", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3110", "restSeconds": 60 },
+        { "block": "C1", "exercise": "incline-db-curl", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "4010", "restSeconds": 45 },
+        { "block": "C2", "exercise": "rope-pushdown", "sets": 3, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3010", "restSeconds": 45 }
+      ]
+    },
+    {
+      "name": "F2 A — Lower 1 (Forta, S4-6)",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "back-squat", "sets": 6, "repRangeMin": 5, "repRangeMax": 5, "tempo": "4010", "restSeconds": 100, "intensityNote": "80-85% 1RM" },
+        { "block": "A2", "exercise": "kneeling-leg-curl", "sets": 6, "repRangeMin": 5, "repRangeMax": 5, "tempo": "4010", "restSeconds": 100, "intensityNote": "sau Lying Leg Curl" },
+        { "block": "B1", "exercise": "block-deadlift", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "3010", "restSeconds": 120, "intensityNote": "blocuri sub genunchi" },
+        { "block": "B2", "exercise": "hanging-leg-raise", "sets": 4, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3010", "restSeconds": 90, "intensityNote": "strict, fara balans" }
+      ]
+    },
+    {
+      "name": "F2 B — Upper 1 (Forta, S4-6)",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "bench-press", "sets": 6, "repRangeMin": 5, "repRangeMax": 5, "tempo": "3110", "restSeconds": 100 },
+        { "block": "A2", "exercise": "neutral-grip-chin-up", "sets": 6, "repRangeMin": 5, "repRangeMax": 5, "tempo": "3010", "restSeconds": 100, "intensityNote": "lestat" },
+        { "block": "B1", "exercise": "db-shoulder-press", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "4010", "restSeconds": 90, "intensityNote": "sezand" },
+        { "block": "B2", "exercise": "pendlay-row", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "2011", "restSeconds": 90 },
+        { "block": "C1", "exercise": "external-rotation-elbow", "sets": 3, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3010", "restSeconds": 60 },
+        { "block": "C2", "exercise": "trap-3-raise", "sets": 3, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3010", "restSeconds": 60 }
+      ]
+    },
+    {
+      "name": "F2 C — Lower 2 (Forta, S4-6)",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "front-squat", "sets": 5, "repRangeMin": 4, "repRangeMax": 6, "tempo": "4010", "restSeconds": 100 },
+        { "block": "A2", "exercise": "romanian-deadlift", "sets": 5, "repRangeMin": 4, "repRangeMax": 6, "tempo": "4010", "restSeconds": 100, "intensityNote": "greu" },
+        { "block": "B1", "exercise": "step-up", "sets": 3, "repRangeMin": 6, "repRangeMax": 6, "tempo": "2010", "restSeconds": 90, "intensityNote": "cutie inalta, cu bara, pe picior" },
+        { "block": "B2", "exercise": "standing-calf-raise", "sets": 3, "repRangeMin": 8, "repRangeMax": 8, "tempo": "2210", "restSeconds": 75, "intensityNote": "greu" }
+      ]
+    },
+    {
+      "name": "F2 D — Upper 2 (Forta, S4-6)",
+      "type": "standard",
+      "slots": [
+        { "block": "A1", "exercise": "incline-bench-press", "sets": 5, "repRangeMin": 4, "repRangeMax": 6, "tempo": "4010", "restSeconds": 100 },
+        { "block": "A2", "exercise": "pull-up-pronated", "sets": 5, "repRangeMin": 4, "repRangeMax": 6, "tempo": "4010", "restSeconds": 100, "intensityNote": "lestat" },
+        { "block": "B1", "exercise": "dips", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "3110", "restSeconds": 90, "intensityNote": "lestat" },
+        { "block": "B2", "exercise": "seated-row-wide", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "3011", "restSeconds": 90 },
+        { "block": "C1", "exercise": "barbell-curl", "sets": 3, "repRangeMin": 6, "repRangeMax": 6, "tempo": "4010", "restSeconds": 60 },
+        { "block": "C2", "exercise": "close-grip-bench-press", "sets": 3, "repRangeMin": 6, "repRangeMax": 6, "tempo": "4010", "restSeconds": 60, "intensityNote": "usor" }
+      ]
+    },
+    {
+      "name": "F3 A — Lower giant set (S7-9)",
+      "type": "giant_set",
+      "slots": [
+        { "block": "1", "exercise": "back-squat", "sets": 4, "repRangeMin": 10, "repRangeMax": 10, "tempo": "4010", "restSeconds": 15 },
+        { "block": "2", "exercise": "lying-leg-curl", "sets": 4, "repRangeMin": 10, "repRangeMax": 10, "tempo": "3010", "restSeconds": 15 },
+        { "block": "3", "exercise": "leg-press", "sets": 4, "repRangeMin": 15, "repRangeMax": 15, "tempo": "2010", "restSeconds": 15, "intensityNote": "picioare sus pe platforma" },
+        { "block": "4", "exercise": "romanian-deadlift", "sets": 4, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3010", "restSeconds": 15 },
+        { "block": "5", "exercise": "kb-swing", "sets": 4, "repRangeMin": 20, "repRangeMax": 20, "tempo": "X", "restSeconds": 120, "restSecondsBetweenRounds": 120 }
+      ]
+    },
+    {
+      "name": "F3 B — Upper giant set (S7-9)",
+      "type": "giant_set",
+      "slots": [
+        { "block": "1", "exercise": "incline-db-press", "sets": 4, "repRangeMin": 10, "repRangeMax": 10, "tempo": "3010", "restSeconds": 15 },
+        { "block": "2", "exercise": "chin-up-supinated", "sets": 4, "repRangeMin": 8, "repRangeMax": 10, "tempo": "3010", "restSeconds": 15 },
+        { "block": "3", "exercise": "db-shoulder-press", "sets": 4, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3010", "restSeconds": 15 },
+        { "block": "4", "exercise": "seated-cable-row", "sets": 4, "repRangeMin": 12, "repRangeMax": 12, "tempo": "2011", "restSeconds": 15 },
+        { "block": "5", "exercise": "push-up", "sets": 4, "tempo": "2010", "restSeconds": 120, "restSecondsBetweenRounds": 120, "intensityNote": "la esec" }
+      ]
+    },
+    {
+      "name": "F3 C — Lower giant set 2 (S7-9)",
+      "type": "giant_set",
+      "slots": [
+        { "block": "1", "exercise": "front-squat", "sets": 4, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3010", "restSeconds": 15 },
+        { "block": "2", "exercise": "walking-lunge", "sets": 4, "repRangeMin": 10, "repRangeMax": 10, "tempo": "2010", "restSeconds": 15, "intensityNote": "10 pe picior" },
+        { "block": "3", "exercise": "back-extension-45", "sets": 4, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3012", "restSeconds": 15 },
+        { "block": "4", "exercise": "seated-leg-curl", "sets": 4, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3010", "restSeconds": 15 },
+        { "block": "5", "exercise": "farmers-walk", "sets": 4, "tempo": "X", "restSeconds": 120, "restSecondsBetweenRounds": 120, "intensityNote": "40 m" }
+      ]
+    },
+    {
+      "name": "F3 D — Upper giant set 2 (S7-9)",
+      "type": "giant_set",
+      "slots": [
+        { "block": "1", "exercise": "bench-press", "sets": 4, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3110", "restSeconds": 15 },
+        { "block": "2", "exercise": "pendlay-row", "sets": 4, "repRangeMin": 10, "repRangeMax": 10, "tempo": "2011", "restSeconds": 15 },
+        { "block": "3", "exercise": "dips", "sets": 4, "repRangeMin": 10, "repRangeMax": 12, "tempo": "3010", "restSeconds": 15 },
+        { "block": "4", "exercise": "face-pull", "sets": 4, "repRangeMin": 15, "repRangeMax": 15, "tempo": "2012", "restSeconds": 15 },
+        { "block": "5", "exercise": "hammer-curl", "sets": 4, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3010", "restSeconds": 10, "intensityNote": "superset cu Rope Pushdown" },
+        { "block": "6", "exercise": "rope-pushdown", "sets": 4, "repRangeMin": 12, "repRangeMax": 12, "tempo": "3010", "restSeconds": 120, "restSecondsBetweenRounds": 120 }
+      ]
+    },
+    {
+      "name": "F4 A — Lower 1 wave (S10-12)",
+      "type": "wave",
+      "slots": [
+        { "block": "A1", "exercise": "back-squat", "sets": 6, "tempo": "4010", "restSeconds": 100, "waveScheme": [[7, 5, 3], [7, 5, 3]], "intensityNote": "tinta: +2-3kg fata de Faza 2" },
+        { "block": "A2", "exercise": "lying-leg-curl", "sets": 6, "tempo": "4010", "restSeconds": 100, "waveScheme": [[7, 5, 3], [7, 5, 3]] },
+        { "block": "B1", "exercise": "block-deadlift", "sets": 4, "repRangeMin": 5, "repRangeMax": 5, "tempo": "3010", "restSeconds": 120 },
+        { "block": "B2", "exercise": "hanging-leg-raise", "sets": 4, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3010", "restSeconds": 90, "intensityNote": "strict" }
+      ]
+    },
+    {
+      "name": "F4 B — Upper 1 wave (S10-12)",
+      "type": "wave",
+      "slots": [
+        { "block": "A1", "exercise": "bench-press", "sets": 6, "tempo": "3110", "restSeconds": 100, "waveScheme": [[7, 5, 3], [7, 5, 3]] },
+        { "block": "A2", "exercise": "neutral-grip-chin-up", "sets": 6, "tempo": "3010", "restSeconds": 100, "waveScheme": [[7, 5, 3], [7, 5, 3]], "intensityNote": "lestat" },
+        { "block": "B1", "exercise": "db-shoulder-press", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "4010", "restSeconds": 90, "intensityNote": "sezand" },
+        { "block": "B2", "exercise": "pendlay-row", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "2011", "restSeconds": 90 },
+        { "block": "C1", "exercise": "external-rotation-elbow", "sets": 3, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3010", "restSeconds": 60 },
+        { "block": "C2", "exercise": "trap-3-raise", "sets": 3, "repRangeMin": 8, "repRangeMax": 8, "tempo": "3010", "restSeconds": 60 }
+      ]
+    },
+    {
+      "name": "F4 C — Lower 2 wave (S10-12)",
+      "type": "wave",
+      "slots": [
+        { "block": "A1", "exercise": "front-squat", "sets": 6, "tempo": "4010", "restSeconds": 100, "waveScheme": [[6, 4, 2], [6, 4, 2]] },
+        { "block": "A2", "exercise": "romanian-deadlift", "sets": 5, "repRangeMin": 5, "repRangeMax": 5, "tempo": "4010", "restSeconds": 100, "intensityNote": "greu" },
+        { "block": "B1", "exercise": "step-up", "sets": 3, "repRangeMin": 6, "repRangeMax": 6, "tempo": "2010", "restSeconds": 90, "intensityNote": "cutie inalta, cu bara, pe picior" },
+        { "block": "B2", "exercise": "standing-calf-raise", "sets": 3, "repRangeMin": 8, "repRangeMax": 8, "tempo": "2210", "restSeconds": 75, "intensityNote": "greu" }
+      ]
+    },
+    {
+      "name": "F4 D — Upper 2 wave (S10-12)",
+      "type": "wave",
+      "slots": [
+        { "block": "A1", "exercise": "incline-bench-press", "sets": 6, "tempo": "4010", "restSeconds": 100, "waveScheme": [[6, 4, 2], [6, 4, 2]] },
+        { "block": "A2", "exercise": "pull-up-pronated", "sets": 5, "repRangeMin": 5, "repRangeMax": 5, "tempo": "4010", "restSeconds": 100, "intensityNote": "lestat" },
+        { "block": "B1", "exercise": "dips", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "3110", "restSeconds": 90, "intensityNote": "lestat" },
+        { "block": "B2", "exercise": "seated-row-wide", "sets": 4, "repRangeMin": 6, "repRangeMax": 6, "tempo": "3011", "restSeconds": 90 }
+      ]
+    }
+  ]
+}

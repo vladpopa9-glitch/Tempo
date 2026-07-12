@@ -1,0 +1,87 @@
+[
+  {
+    "id": "farmers-walk",
+    "name": "Farmer's Walk",
+    "aliases": ["mersul fermierului"],
+    "pattern": "carry",
+    "primaryMuscles": ["antebrate", "trapez"],
+    "secondaryMuscles": ["abdomen", "fesieri", "gambe", "erectori spinali"],
+    "equipment": ["gantere", "kettlebell", "trap bar"],
+    "cues": [
+      "Ridica greutatile ca la o indreptare, nu din spate",
+      "Umerii trasi usor inapoi, privirea inainte",
+      "Pasi scurti si rapizi, trunchiul complet rigid"
+    ],
+    "commonFaults": [
+      "Umerii se prabusesc in fata sub greutate",
+      "Aplecarea laterala a trunchiului",
+      "Pasi lungi care destabilizeaza bazinul"
+    ],
+    "tempoGuidance": "Se dozeaza in distanta sau timp, nu in tempo; mentine postura pana la ultimul metru.",
+    "unilateral": false,
+    "substitutions": ["suitcase-carry", "front-rack-carry", "trap-bar-deadlift"]
+  },
+  {
+    "id": "suitcase-carry",
+    "name": "Suitcase Carry",
+    "aliases": ["carat unilateral", "mersul cu valiza"],
+    "pattern": "carry",
+    "primaryMuscles": ["oblici", "antebrate"],
+    "secondaryMuscles": ["trapez", "fesieri", "abdomen"],
+    "equipment": ["kettlebell", "gantere"],
+    "cues": [
+      "Greutate intr-o singura mana, corpul perfect vertical",
+      "Nu lasa umarul incarcat sa coboare",
+      "Bazinul ramane la nivel in timpul mersului"
+    ],
+    "commonFaults": [
+      "Inclinarea trunchiului spre partea libera",
+      "Soldul incarcat se lasa cu fiecare pas"
+    ],
+    "tempoGuidance": "Prescrie pe distanta pe fiecare parte; opreste setul cand postura cedeaza, nu cand ard antebratele.",
+    "unilateral": true,
+    "substitutions": ["farmers-walk", "overhead-carry", "side-plank"]
+  },
+  {
+    "id": "overhead-carry",
+    "name": "Overhead Carry",
+    "aliases": ["carat cu bratul deasupra capului"],
+    "pattern": "carry",
+    "primaryMuscles": ["deltoid anterior", "trapez"],
+    "secondaryMuscles": ["triceps", "abdomen", "oblici", "rotatori externi"],
+    "equipment": ["kettlebell", "gantere"],
+    "cues": [
+      "Bratul complet blocat, bicepsul langa ureche",
+      "Coastele jos, nu compensa din lombari",
+      "Mers lent, fiecare pas sub control"
+    ],
+    "commonFaults": [
+      "Cotul se indoaie pe parcurs",
+      "Arcuirea lombarilor pentru a sustine greutatea"
+    ],
+    "tempoGuidance": "Distanta scurta si incarcatura moderata; stabilitatea umarului dicteaza dozajul, nu tempo-ul.",
+    "unilateral": true,
+    "substitutions": ["front-rack-carry", "farmers-walk", "z-press"]
+  },
+  {
+    "id": "front-rack-carry",
+    "name": "Front-Rack Carry",
+    "aliases": ["carat cu kettlebell in pozitie rack"],
+    "pattern": "carry",
+    "primaryMuscles": ["abdomen", "trapez"],
+    "secondaryMuscles": ["deltoid anterior", "biceps", "fesieri", "oblici"],
+    "equipment": ["kettlebell"],
+    "cues": [
+      "Kettlebell sprijinit pe antebrat si piept, cotul strans",
+      "Trunchi vertical, coastele coborate",
+      "Respira in spatele tensiunii, nu o pierde"
+    ],
+    "commonFaults": [
+      "Extensie lombara sub incarcatura frontala",
+      "Coatele cad si greutatea trage trunchiul in fata"
+    ],
+    "tempoGuidance": "Dozat pe timp sub tensiune, 30-60 de secunde de mers cu postura intacta.",
+    "unilateral": false,
+    "substitutions": ["farmers-walk", "suitcase-carry", "overhead-carry"]
+  }
+]
