@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-surface text-ink font-body antialiased;
+    overscroll-behavior-y: none;
+  }
+  /* Numerals are the heroes: condensed, tabular, tight. */
+  .display-num {
+    @apply font-display font-semibold tracking-tight;
+    font-variant-numeric: tabular-nums;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-card border border-edge rounded-xl;
+  }
+  .btn-primary {
+    @apply min-h-touch px-6 rounded-xl bg-signal text-surface font-display font-semibold text-lg uppercase tracking-wide
+      active:brightness-90 disabled:opacity-40 disabled:pointer-events-none select-none;
+  }
+  .btn-secondary {
+    @apply min-h-touch px-5 rounded-xl bg-raised border border-edge text-ink font-medium
+      active:bg-card disabled:opacity-40 select-none;
+  }
+  .btn-ghost {
+    @apply min-h-touch px-4 rounded-xl text-ink-muted active:text-ink select-none;
+  }
+  .chip {
+    @apply inline-flex items-center min-h-touch px-4 rounded-full border border-edge bg-raised text-sm text-ink-muted
+      data-[on=true]:border-signal data-[on=true]:text-signal select-none;
+  }
+  .field {
+    @apply w-full min-h-touch bg-raised border border-edge rounded-lg px-3 text-ink placeholder:text-ink-faint
+      focus:outline-none focus:border-signal;
+  }
+}
+
+/* Full-screen alarm flash */
+@keyframes tempo-flash {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 0.85; }
+}
+.alarm-flash {
+  animation: tempo-flash 0.5s ease-in-out 3;
+}
