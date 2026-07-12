@@ -1,6 +1,11 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  // relative:true resolves globs against this file, not the CWD — the dev
+  // server may be launched from a parent directory.
+  content: {
+    relative: true,
+    files: ['./index.html', './src/**/*.{ts,tsx}'],
+  },
   theme: {
     extend: {
       colors: {

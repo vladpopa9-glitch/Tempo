@@ -47,14 +47,41 @@ function w(slots: Partial<Workout['slots'][number]>[], type: Workout['type'] = '
 }
 
 describe('guardrails', () => {
-  it('flags long rests on lactate methods with the WHY', () => {
-    const warnings = checkWorkout(w([{ block: 'A1', restSeconds: 180 }]), 'gbc', exMap);
+  it('flags a long-rest outlier in a GBC workout with the WHY', () => {
+    const workout = w([
+      { block: 'A1', restSeconds: 180 },
+      { block: 'A2', exerciseId: 'rdl', restSeconds: 60 },
+      { block: 'B1', exerciseId: 'bench', restSeconds: 60 },
+      { block: 'B2', exerciseId: 'row', restSeconds: 60 },
+    ]);
+    const warnings = checkWorkout(workout, 'gbc', exMap).filter((x) => x.id.startsWith('rest-'));
     expect(warnings).toHaveLength(1);
     expect(warnings[0]!.message).toContain('lactat');
   });
 
   it('does not flag long rests on strength methods', () => {
     expect(checkWorkout(w([{ block: 'A1', restSeconds: 180 }]), 'wave', exMap)).toHaveLength(0);
+  });
+
+  it('does not flag a strength phase inside a mixed program (all rests long by design)', () => {
+    const workout = w([
+      { block: 'A1', restSeconds: 100 },
+      { block: 'A2', exerciseId: 'rdl', restSeconds: 100 },
+      { block: 'B1', exerciseId: 'bench', restSeconds: 120 },
+    ]);
+    expect(checkWorkout(workout, 'gbc', exMap).filter((x) => x.id.startsWith('rest-'))).toHaveLength(0);
+  });
+
+  it('does not flag prescribed between-round rests in tri/giant sets', () => {
+    const workout = w(
+      [
+        { block: 'A1', restSeconds: 10 },
+        { block: 'A2', exerciseId: 'rdl', restSeconds: 10 },
+        { block: 'A3', exerciseId: 'bench', restSeconds: 180 },
+      ],
+      'tri_set',
+    );
+    expect(checkWorkout(workout, '6-12-25', exMap).filter((x) => x.id.startsWith('rest-'))).toHaveLength(0);
   });
 
   it('flags two pushes paired as A1/A2', () => {
@@ -89,7 +116,12 @@ describe('guardrails', () => {
   });
 
   it('warnings never block: they are plain data', () => {
-    const warnings = checkWorkout(w([{ block: 'A1', restSeconds: 300 }]), 'gbc', exMap);
+    const workout = w([
+      { block: 'A1', restSeconds: 300 },
+      { block: 'A2', exerciseId: 'rdl', restSeconds: 60 },
+      { block: 'B1', exerciseId: 'row', restSeconds: 45 },
+    ]);
+    const warnings = checkWorkout(workout, 'gbc', exMap);
     expect(warnings[0]).toHaveProperty('message');
     expect(warnings[0]).toHaveProperty('title');
   });

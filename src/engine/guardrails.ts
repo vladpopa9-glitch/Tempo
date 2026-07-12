@@ -36,9 +36,16 @@ export function checkWorkout(
 ): CoachWarning[] {
   const warnings: CoachWarning[] = [];
   const lactateMethod = method === 'gbc' || method === '6-12-25';
+  // The lactate rule targets GBC-style short-rest workouts. Circuits carry
+  // their own long between-round rests, and strength phases inside a mixed
+  // program (recomp 12S) legitimately rest 100s+ — so gate on the workout's
+  // typical rest, and only flag outlier slots.
+  const rests = workout.slots.map((s) => s.restSeconds).sort((a, b) => a - b);
+  const medianRest = rests.length === 0 ? 0 : rests[Math.floor(rests.length / 2)]!;
+  const lactateWorkout = lactateMethod && workout.type === 'standard' && medianRest <= 60;
 
   for (const slot of workout.slots) {
-    if (lactateMethod && workout.type !== 'wave' && slot.restSeconds > 90) {
+    if (lactateWorkout && slot.restSeconds > 90) {
       warnings.push({
         id: `rest-${workout.id}-${slot.id}`,
         scope: 'slot',

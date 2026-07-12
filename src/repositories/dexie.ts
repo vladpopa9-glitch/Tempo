@@ -25,7 +25,7 @@ import type {
 } from './interfaces';
 
 const protocols: ProtocolRepository = {
-  list: () => db.protocolTemplates.orderBy('name').toArray(),
+  list: () => db.protocolTemplates.toArray().then((a) => a.sort((x, y) => x.name.localeCompare(y.name))),
   getBySlug: (slug) => db.protocolTemplates.where('slug').equals(slug).first(),
   get: (id) => db.protocolTemplates.get(id),
   replaceAll: async (templates: ProtocolTemplate[]) => {
